@@ -1,0 +1,812 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>بوصلة — مقاييس اكتشاف الذات</title>
+<meta name="claude:search" content="منصة عربية لاختبارات اكتشاف الذات للشباب تضم مقياس هيرمان لأنماط التفكير ومقياس ديسك للسلوك ومقياس هولاند للميول المهنية. يجيب المشارك بنعم أو لا ثم يحصل على تقرير مفصل برسوم بيانية، ويرسل رمز نتيجته لمدربه. تتضمن لوحة للمدرب لحفظ المتدربين وقراءة تقارير الكوتشنج وخطة الجلسة.">
+<style>
+@font-face{font-family:'IBM Plex Sans Arabic';font-weight:400;font-display:swap;src:url(fonts/ibm-400-arabic.woff2) format('woff2');unicode-range:U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1}
+@font-face{font-family:'IBM Plex Sans Arabic';font-weight:400;font-display:swap;src:url(fonts/ibm-400-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'IBM Plex Sans Arabic';font-weight:600;font-display:swap;src:url(fonts/ibm-600-arabic.woff2) format('woff2');unicode-range:U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1}
+@font-face{font-family:'IBM Plex Sans Arabic';font-weight:600;font-display:swap;src:url(fonts/ibm-600-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Readex Pro';font-weight:500 700;font-display:swap;src:url(fonts/readex-600-arabic.woff2) format('woff2');unicode-range:U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1}
+@font-face{font-family:'Readex Pro';font-weight:500 700;font-display:swap;src:url(fonts/readex-600-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+
+</style>
+<style>
+/* VOICE: هادئ وفاخر ودافئ — مثل منتج مصقول، يحدّث الشاب كراشد
+   IDEA: معرض زجاجي ناعم على منصة عرض: بطاقات مقاييس متدرجة تطفو فوق حصى وأوراق
+   PICTURE: مشهد بطاقات (برتقالية، خضراء عميقة، بيضاء زجاجية) فوق منصة بيضاوية مع حصى رمادية وأوراق خضراء
+   COLOUR and TYPE: أرضية رملية فاتحة بإضاءة دافئة، أخضر زمردي عميق، برتقالي مشمشي؛ زين للعناوين وعام الحرف اليدوية للنص
+   LAYOUT: شريط تنقل كبسولي عائم، بطل بعمودين، بطاقات بنتو، تقرير بأقسام زجاجية */
+@font-face{font-family:'Zain';font-weight:400 600;font-display:swap;src:url(fonts/zain-500.woff2) format('woff2')}
+@font-face{font-family:'Zain';font-weight:700 900;font-display:swap;src:url(fonts/zain-800.woff2) format('woff2')}
+@font-face{font-family:'Handicrafts';font-weight:300 500;font-display:swap;src:url(fonts/handicrafts-400.woff2) format('woff2')}
+@font-face{font-family:'Handicrafts';font-weight:600 900;font-display:swap;src:url(fonts/handicrafts-600.woff2) format('woff2')}
+:root{color-scheme:light dark;
+--bg:light-dark(#f1eee8,#0f1412);--ink:light-dark(#1b2220,#edf1ee);--muted:light-dark(#68706b,#9aa59f);
+--glass:light-dark(rgba(255,255,255,.74),rgba(32,40,37,.72));--glass2:light-dark(rgba(255,255,255,.5),rgba(255,255,255,.05));
+--edge:light-dark(rgba(255,255,255,.95),rgba(255,255,255,.07));--line:light-dark(#e4dfd6,#28322e);
+--green:#0f5c4a;--green2:#1d7d62;--sage:light-dark(#e3ebe4,#1a2823);--orange:#f28a30;--orink:light-dark(#c25e10,#ffa860);
+--gO:linear-gradient(150deg,#fcc07e 0%,#f59a45 45%,#ea7520 100%);
+--gG:linear-gradient(155deg,#238a6b 0%,#0f5c4a 50%,#0a3e32 100%);
+--sh:0 1px 0 var(--edge) inset,0 24px 48px -28px light-dark(rgba(80,60,35,.38),rgba(0,0,0,.7)),0 6px 14px -10px light-dark(rgba(80,60,35,.18),rgba(0,0,0,.5));
+--r:28px;--hf:'Zain','Readex Pro',sans-serif;--bf:'Handicrafts','IBM Plex Sans Arabic',system-ui,sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:90px}
+body{margin:0;color:var(--ink);font:17px/1.75 var(--bf);overflow-x:clip;background:radial-gradient(1100px 620px at 88% -8%,light-dark(#fddcbc,#2b1f14) 0%,transparent 62%),radial-gradient(900px 560px at -8% 18%,light-dark(#dde9e0,#11241d) 0%,transparent 60%),var(--bg);background-repeat:no-repeat;min-height:100vh}
+h1,h2,h3,h4{font-family:var(--hf);font-feature-settings:"calt" 0;line-height:1.15;margin:0;text-wrap:balance;font-weight:800}
+h1{font-size:clamp(38px,5.6vw,62px)}h2{font-size:clamp(28px,3.4vw,40px)}h3{font-size:23px}h4{font-size:20px}
+p{margin:0 0 .6em}
+button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid var(--orange);outline-offset:3px;border-radius:12px}
+.wrap{max-width:1200px;margin:0 auto;padding:0 max(4vw,16px)}
+.glass,.card,.box{background:var(--glass);-webkit-backdrop-filter:blur(18px) saturate(1.2);backdrop-filter:blur(18px) saturate(1.2);border-radius:var(--r);box-shadow:var(--sh)}
+/* top bar */
+.top{padding:16px 0 0;position:relative;z-index:10}
+.navbar{display:flex;align-items:center;gap:12px;min-height:64px;padding:8px 10px 8px 18px;border-radius:999px;background:var(--glass);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);box-shadow:var(--sh)}
+.brand{display:flex;align-items:center;gap:10px;font:800 26px var(--hf);font-feature-settings:"calt" 0;background:none;border:0;padding:4px 6px;color:var(--ink)}
+.brand small{font:400 14px var(--bf);color:var(--muted)}
+.top nav{margin-inline-start:auto;display:flex;gap:8px}
+.navb{background:var(--gG);color:#fff;border:0;border-radius:999px;padding:10px 20px;min-height:46px;font-size:15px;font-weight:600;box-shadow:0 8px 18px -10px rgba(15,92,74,.8)}
+/* hero */
+.hero{padding:clamp(28px,5vw,64px) 0 clamp(24px,3vw,40px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:clamp(24px,4vw,56px);align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;padding:6px 14px 6px 8px;border-radius:999px;background:var(--glass);box-shadow:var(--sh);font-size:15px;color:var(--muted);margin-bottom:18px}
+.eyebrow i{width:26px;height:26px;border-radius:50%;background:var(--gO);display:block}
+.hero p.lead{font-size:19px;color:var(--muted);max-width:32em;margin-top:18px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.scene{position:relative;aspect-ratio:1/.92;container-type:inline-size;width:100%}
+.scene .deco{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.fc{position:absolute;border-radius:7cqw;padding:5cqw 5cqw;box-shadow:0 3cqw 6cqw -3cqw rgba(70,45,20,.45),0 1px 0 rgba(255,255,255,.6) inset;display:flex;flex-direction:column;gap:1.2cqw;overflow:hidden;animation:float 7s ease-in-out infinite}
+.fc b{font:800 5.8cqw/1.05 var(--hf);font-feature-settings:"calt" 0}.fc small{font-size:2.7cqw;opacity:.85;line-height:1.3}
+.fc-o{background:var(--gO);color:#fff;left:1%;top:3%;width:27%;height:39%}
+.fc-g{background:var(--gG);color:#fff;left:72%;top:3%;width:27%;height:39%;animation-delay:-2s}
+.fc-w{background:light-dark(rgba(255,255,255,.9),rgba(40,48,45,.9));color:var(--ink);left:36.5%;top:0;width:27%;height:27%;animation-delay:-4s}
+.fc{transition:box-shadow .5s}
+.fc.on{box-shadow:0 0 0 .7cqw rgba(255,255,255,.95),0 0 0 1.8cqw rgba(242,138,48,.38),0 3cqw 6cqw -3cqw rgba(70,45,20,.45)}
+.cwrap{position:absolute;left:28.5%;top:30%;width:43%;z-index:1}
+.cmp{width:100%;height:auto;display:block;overflow:visible}
+.ndl{transform-box:view-box;transform-origin:200px 270px;transition:transform 1.4s cubic-bezier(.3,1.7,.5,1)}
+.ndw{transform-box:view-box;transform-origin:200px 270px;animation:jit 2.8s ease-in-out infinite}
+@keyframes jit{0%,100%{transform:rotate(-1.5deg)}50%{transform:rotate(2deg)}}
+.cap{position:absolute;left:50%;transform:translateX(-50%);bottom:2%;display:flex;align-items:center;gap:1.5cqw;white-space:nowrap;padding:1.3cqw 3.6cqw;border-radius:999px;background:var(--glass);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);box-shadow:var(--sh);font:600 3.1cqw var(--bf);z-index:2}
+.cap i{width:2cqw;height:2cqw;border-radius:50%;background:var(--gO);flex:none}
+.fc .pw{white-space:nowrap;margin-top:auto;align-self:flex-start;background:rgba(255,255,255,.92);color:#7a3d0c;border-radius:999px;padding:1cqw 3cqw;font-size:2.8cqw;font-weight:600}
+.fc .pg{margin-top:auto;align-self:flex-start;background:var(--gG);color:#fff;border-radius:999px;padding:1cqw 3cqw;font-size:2.8cqw}
+.fc svg{display:block;flex:none}.fc svg.wave{position:absolute;inset:auto 0 0 0;width:100%;height:55%;opacity:.7}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-1.4cqw)}}
+@media (prefers-reduced-motion:reduce){.fc{animation:none}.ndw{animation:none}.ndl{transition:none}.qcard{animation:none!important}}
+.band{padding:clamp(28px,4vw,56px) 0}
+.sect-h{display:flex;align-items:end;justify-content:space-between;gap:16px;margin:clamp(12px,2vw,24px) 0 18px}
+.tests{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.tcard{position:relative;display:flex;flex-direction:column;gap:10px;text-align:start;border:0;border-radius:var(--r);padding:26px;min-height:270px;box-shadow:var(--sh);transition:transform .2s,filter .2s,opacity .2s;overflow:hidden}
+.tcard h3{font-size:30px}
+.tcard.o{background:var(--gO);color:#fff}.tcard.g{background:var(--gG);color:#fff}.tcard.w{background:var(--glass);color:var(--ink)}
+.tcard .wave{position:absolute;inset:auto 0 0 0;height:55%;pointer-events:none;opacity:.55}
+.tcard>*{position:relative}
+.tcard[aria-pressed=false]{filter:saturate(.25);opacity:.62}
+.tcard:hover{transform:translateY(-3px)}
+.tcard .row{display:flex;align-items:center;gap:10px;justify-content:space-between}
+.tick{width:34px;height:34px;border-radius:50%;border:2px solid currentColor;display:grid;place-items:center;flex:none;opacity:.9}
+.tcard[aria-pressed=true] .tick{background:#fff;border-color:#fff;color:var(--green)}
+.tcard.w[aria-pressed=true] .tick{background:var(--gG);border-color:transparent;color:#fff}
+.tcard .meta{color:inherit;opacity:.8;margin-top:auto}
+.meta{color:var(--muted);font-size:15px}
+.dots{display:flex;gap:5px}.dots i{width:14px;height:14px;border-radius:50%;display:block;box-shadow:0 0 0 2px rgba(255,255,255,.7)}
+.form{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1.4fr) auto;gap:14px;align-items:end;margin-top:20px;padding:22px}
+label{display:block;font-size:15px;color:var(--muted);margin-bottom:6px}
+.in{width:100%;min-height:52px;padding:10px 18px;border:1.5px solid transparent;border-radius:999px;background:light-dark(rgba(241,238,232,.9),rgba(15,20,18,.7));font-size:16px;box-shadow:inset 0 1px 3px rgba(0,0,0,.06)}
+select.in{appearance:none;background-image:linear-gradient(45deg,transparent 50%,currentColor 50%),linear-gradient(135deg,currentColor 50%,transparent 50%);background-position:18px 50%,24px 50%;background-size:6px 6px;background-repeat:no-repeat}
+textarea.in{border-radius:20px;min-height:120px;resize:vertical;line-height:1.6;padding:14px 18px}
+.in:focus{border-color:var(--green2);outline:none;background:var(--glass)}
+.btn{min-height:52px;padding:10px 26px;border-radius:999px;border:0;background:var(--gG);color:#fff;font-weight:600;font-size:16px;display:inline-flex;align-items:center;justify-content:center;gap:8px;white-space:nowrap;box-shadow:0 10px 22px -12px rgba(15,92,74,.85);text-decoration:none;transition:transform .15s,filter .15s}
+.btn:hover{filter:brightness(1.08);transform:translateY(-1px)}.btn:disabled{opacity:.5;cursor:not-allowed;transform:none}
+.btn.or{background:var(--gO);box-shadow:0 10px 22px -12px rgba(234,117,32,.9)}
+.btn.ghost{background:var(--glass);color:var(--ink);box-shadow:var(--sh)}
+.btn.sea{background:var(--gG)}.btn.wa{background:linear-gradient(150deg,#3ccf7a,#1a9e55)}
+.btn.lite{background:rgba(255,255,255,.95);color:var(--green);box-shadow:0 8px 20px -12px rgba(0,0,0,.5)}
+.err{color:var(--orink);font-size:15px;min-height:1.4em;margin-top:6px}
+.how{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.how>div{padding:24px}.how b{display:block;font:800 24px var(--hf);font-feature-settings:"calt" 0;margin:10px 0 6px}
+.how .ic{width:52px;height:52px;border-radius:18px;display:grid;place-items:center;color:#fff}
+.resume{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;padding:18px 22px;margin-top:18px}
+/* quiz */
+.quiz{max-width:780px;margin:0 auto;padding:28px max(4vw,16px) 64px}
+.qhead{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.chip{display:inline-flex;align-items:center;gap:8px;padding:6px 16px 6px 8px;border-radius:999px;background:var(--glass);box-shadow:var(--sh);font-size:15px;font-weight:600}
+.bar{height:10px;background:light-dark(rgba(0,0,0,.06),rgba(255,255,255,.08));border-radius:99px;overflow:hidden;margin:16px 0 6px}
+.bar>i{display:block;height:100%;background:var(--gO);border-radius:99px;transition:width .35s}
+.steps{display:flex;gap:6px;margin-top:10px}.steps span{flex:1;height:5px;border-radius:9px;background:light-dark(rgba(0,0,0,.07),rgba(255,255,255,.08))}.steps span.on{background:var(--gG)}
+.qcard{margin-top:22px;border-radius:36px;padding:clamp(26px,5vw,48px);min-height:330px;display:flex;flex-direction:column;animation:rise .4s cubic-bezier(.2,.8,.2,1) both;background:var(--glass);-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px);box-shadow:var(--sh)}
+@keyframes rise{from{opacity:0;transform:translateY(16px) scale(.985)}to{opacity:1;transform:none}}
+.qnum{color:var(--muted);font-size:15px}
+.qtext{font:800 clamp(26px,3.8vw,36px)/1.4 var(--hf);font-feature-settings:"calt" 0;margin:14px 0 26px;flex:1}
+.qprompt{color:var(--muted);font-size:16px;margin-bottom:14px}
+.ans{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.ans button{min-height:68px;border-radius:999px;font:800 24px var(--hf);border:0;background:light-dark(rgba(241,238,232,.95),rgba(15,20,18,.6));box-shadow:inset 0 1px 2px rgba(0,0,0,.05);transition:transform .12s}
+.ans button:active{transform:scale(.97)}
+.ans .yes:hover,.ans .yes.sel{background:var(--gG);color:#fff;box-shadow:0 12px 24px -12px rgba(15,92,74,.9)}
+.ans .no:hover,.ans .no.sel{background:var(--gO);color:#fff;box-shadow:0 12px 24px -12px rgba(234,117,32,.9)}
+.qfoot{display:flex;justify-content:space-between;align-items:center;margin-top:16px;color:var(--muted);font-size:15px;gap:10px}
+.link{background:none;border:0;color:var(--muted);text-decoration:underline;padding:10px 4px;min-height:44px}
+.intro{text-align:center;align-items:center;justify-content:center}.intro h2{margin:12px 0}.intro p{color:var(--muted);max-width:36em;margin:0 auto 1em}
+/* report */
+.rhead{padding:clamp(18px,3vw,32px) 0 6px}
+.rcard{position:relative;overflow:hidden;background:var(--gG);color:#f3faf7;border-radius:36px;padding:clamp(26px,4vw,48px);box-shadow:0 30px 60px -30px rgba(10,62,50,.8)}
+.rcard .wave{position:absolute;inset:auto 0 0 0;width:100%;height:70%;pointer-events:none}
+.rcard>*{position:relative}
+.rcard .pebble{position:absolute;width:150px;height:150px;border-radius:50%;left:-40px;top:-50px;background:radial-gradient(circle at 35% 30%,#fcd29e,#f28a30 55%,#c85d12);opacity:.95;box-shadow:0 20px 40px -10px rgba(0,0,0,.4)}
+.rhead .who{opacity:.82;font-size:16px}
+.rhead h1{margin-top:6px}
+.sum{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:26px}
+.sum div{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);border-radius:22px;padding:16px 18px;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.sum small{opacity:.8;display:block;font-size:14px}
+.sum b{font:800 25px var(--hf);font-feature-settings:"calt" 0;display:block;margin-top:4px}
+.jump{display:flex;gap:8px;overflow-x:auto;padding:14px 0;position:sticky;top:0;z-index:5}
+.jump button{flex:none;border:0;background:var(--glass);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);box-shadow:var(--sh);border-radius:999px;padding:8px 20px;min-height:46px;font-size:15px;font-weight:600}
+.sec{padding:clamp(26px,4vw,46px) 0}
+.sec>.wrap>h2{margin-bottom:6px}
+.kicker{display:inline-flex;align-items:center;gap:8px;color:var(--orink);font-weight:600;font-size:15px;margin-bottom:8px}
+.kicker::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--gO)}
+.g2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:22px;align-items:stretch;margin-top:22px}
+.g2>div{background:var(--glass);border-radius:var(--r);box-shadow:var(--sh);padding:clamp(18px,2.6vw,28px)}
+.g3{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;margin-top:18px}
+.fig{position:relative;width:100%;max-width:460px;margin:0 auto}
+.fig svg{width:100%;height:auto;display:block}
+.rows{display:grid;gap:16px}
+.rrow .top2{display:flex;justify-content:space-between;gap:10px;font-weight:600}
+.rrow .top2 span:last-child{white-space:nowrap;font-variant-numeric:tabular-nums}
+.rbar{height:14px;background:light-dark(rgba(0,0,0,.06),rgba(255,255,255,.08));border-radius:99px;overflow:hidden;margin-top:7px}
+.rbar i{display:block;height:100%;border-radius:99px}
+.lvl{font-size:14px;color:var(--muted);margin-top:3px}
+.pill{display:inline-block;padding:3px 12px;border-radius:999px;font-size:13px;font-weight:600;background:var(--sage);color:light-dark(#0f5c4a,#9fd8c4)}
+.box{padding:22px 24px}
+.box h4{margin-bottom:10px;display:flex;align-items:center;gap:10px}
+.box ul{margin:0;padding-inline-start:20px}.box li{margin-bottom:4px}.box li::marker{color:var(--orange)}
+.sw{width:14px;height:14px;border-radius:50%;display:inline-block;flex:none}
+.big{border-radius:22px;padding:18px 22px;margin-top:18px;background:var(--sage);border:0}
+.big p{font-size:18px;margin:0}
+.kw{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}.kw span{padding:4px 14px;border-radius:999px;background:var(--glass2);box-shadow:inset 0 0 0 1px var(--line);font-size:15px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}
+.meter{display:flex;height:40px;border-radius:999px;overflow:hidden;font-size:15px;font-weight:600;color:#fff;margin-top:6px}
+.meter span{display:flex;align-items:center;justify-content:center;white-space:nowrap;padding:0 10px}
+.disc{display:grid;grid-template-columns:1fr 1fr;gap:10px;aspect-ratio:1;width:100%;max-width:380px;margin:0 auto}
+.disc div{border-radius:24px;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;position:relative;overflow:hidden;box-shadow:0 14px 26px -16px rgba(0,0,0,.5)}
+.disc b{font:800 50px var(--hf);line-height:1}.disc small{font-size:14px;text-align:center;padding:0 6px}
+.coach{background:light-dark(linear-gradient(160deg,#fff4e8,#fde6d0),linear-gradient(160deg,#2a2017,#1f1812));border-radius:var(--r);padding:clamp(20px,3vw,30px);margin-top:22px;box-shadow:var(--sh)}
+.coach h3{display:flex;gap:8px;align-items:center;color:light-dark(#9a4a0c,#ffb57a)}
+.qs{counter-reset:q;list-style:none;padding:0;margin:10px 0 0}
+.qs li{counter-increment:q;position:relative;padding:10px 46px 10px 0;border-bottom:1px dashed light-dark(rgba(154,74,12,.2),rgba(255,255,255,.1))}
+.qs li::before{content:counter(q);position:absolute;right:0;top:10px;width:32px;height:32px;border-radius:50%;background:var(--gG);color:#fff;display:grid;place-items:center;font-size:14px;font-weight:600}
+.plan{display:grid;gap:12px;margin-top:12px}
+.plan>div{display:grid;grid-template-columns:72px minmax(0,1fr);gap:14px;background:var(--glass);border-radius:20px;padding:14px 18px}
+.plan .t{font:800 18px var(--hf);color:var(--orink);white-space:nowrap}
+.send{border-radius:var(--r);padding:clamp(20px,3vw,30px);display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:20px;align-items:center;background:var(--glass);box-shadow:var(--sh),inset 0 0 0 2px rgba(242,138,48,.55)}
+.code{font:13px/1.5 ui-monospace,monospace;background:light-dark(rgba(241,238,232,.9),rgba(0,0,0,.3));border-radius:16px;padding:12px;word-break:break-all;direction:ltr;text-align:left;max-height:96px;overflow:auto}
+.acts{display:flex;flex-wrap:wrap;gap:10px}
+.toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:12px 22px;border-radius:999px;z-index:50;font-weight:600;opacity:0;transition:opacity .2s;pointer-events:none}
+.toast.on{opacity:1}
+.note{font-size:14px;color:var(--muted)}
+details.raw{margin-top:12px;background:var(--glass);border-radius:20px;padding:4px 18px;box-shadow:var(--sh)}details.raw summary{cursor:pointer;font-weight:600;padding:12px 0;min-height:44px}
+.raw table{width:100%;border-collapse:collapse;font-size:15px}.raw td{padding:6px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+.raw td:first-child{width:40px;text-align:center}
+/* coach dashboard */
+.dash{padding-top:28px;padding-bottom:64px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:20px 0}
+.stats div{border-radius:var(--r);padding:20px 24px;box-shadow:var(--sh)}
+.stats div:nth-child(1){background:var(--gO);color:#fff}.stats div:nth-child(2){background:var(--gG);color:#fff}.stats div:nth-child(3){background:var(--glass)}
+.stats b{font:800 44px/1.1 var(--hf);display:block;font-variant-numeric:tabular-nums}
+.stats span{opacity:.85;font-size:15px}
+.dgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:20px;align-items:start}
+.dgrid>.card{padding:24px}
+.list{display:grid;gap:12px}
+.trow{display:grid;grid-template-columns:50px minmax(0,1fr) auto;gap:14px;align-items:center;text-align:start;background:var(--glass);border:0;border-radius:24px;padding:14px 16px;width:100%;box-shadow:var(--sh);transition:transform .15s}
+.trow:hover{transform:translateY(-2px)}
+.av{width:50px;height:50px;border-radius:50%;background:var(--gO);color:#fff;display:grid;place-items:center;font:800 22px var(--hf);font-feature-settings:"calt" 0}
+.trow:nth-child(even) .av{background:var(--gG)}
+.trow .nm{font-weight:600;font-size:18px}.trow .sub{font-size:14px;color:var(--muted)}
+.st{font-size:13px;padding:4px 12px;border-radius:99px;white-space:nowrap;font-weight:600}
+.st.new{background:#ffe7d1;color:#9a4a0c}.st.sched{background:#dde8ff;color:#2a4fa8}.st.done{background:#d8efe4;color:#0f5c4a}
+.empty{text-align:center;color:var(--muted);padding:36px 16px;border:2px dashed var(--line);border-radius:24px}
+.dhead{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+/* ===== التقرير v3 ===== */
+.rcard .rose{position:absolute;width:min(300px,42%);left:4%;top:50%;transform:translateY(-58%);color:#fff;opacity:.13;pointer-events:none}
+.rhead .who{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.rhead .tag{padding:3px 14px;border-radius:999px;background:var(--gO);color:#fff;font-weight:600;font-size:14px}
+.rcard .sub{opacity:.85;font-size:18px;margin-top:8px;max-width:36em}
+.sum div{display:flex;gap:14px;align-items:center}
+.mv{flex:none;width:58px;height:58px}
+.mh{display:grid;grid-template-columns:1fr 1fr;gap:3px}.mh i{border-radius:8px;display:grid;place-items:center;font:700 12px 'Readex Pro';font-style:normal;color:#fff}
+.mh i:nth-child(1){border-top-right-radius:20px}.mh i:nth-child(2){border-top-left-radius:20px}.mh i:nth-child(3){border-bottom-right-radius:20px}.mh i:nth-child(4){border-bottom-left-radius:20px}
+.md{display:flex;align-items:flex-end;gap:4px;padding:4px;background:rgba(255,255,255,.12);border-radius:14px}.md i{flex:1;border-radius:6px 6px 3px 3px;position:relative}
+.md em{position:absolute;bottom:2px;left:0;right:0;text-align:center;font:700 10px 'Readex Pro';font-style:normal;color:#fff}
+.mr{display:flex;flex-direction:column;justify-content:center;gap:3px;width:auto}.mr{flex-direction:row;align-items:center;gap:0}.mr i{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font:700 14px 'Readex Pro';font-style:normal;color:#fff;border:2px solid rgba(255,255,255,.7);margin-inline-start:-8px}.mr i:first-child{margin-inline-start:0}
+.sum b{font-size:22px}
+.rico{--c:var(--orange);flex:none;width:42px;height:42px;border-radius:14px;display:inline-grid;place-items:center;background:color-mix(in srgb,var(--c) 14%,transparent);color:var(--c)}
+.rico svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.sband{position:relative;overflow:hidden;border-radius:34px;padding:clamp(24px,3.6vw,40px);box-shadow:var(--sh)}
+.sband>*{position:relative}.sband .wave{position:absolute;inset:auto 0 0 0;width:100%;height:75%;pointer-events:none}
+.sband.o{background:var(--gO);color:#fff;box-shadow:0 26px 50px -28px rgba(200,93,18,.75)}
+.sband.g{background:var(--gG);color:#f3faf7;box-shadow:0 26px 50px -28px rgba(10,62,50,.8)}
+.sband.w{background:var(--glass);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px)}
+.sband .bpeb{position:absolute;width:120px;height:120px;border-radius:50%;left:-30px;top:-44px;opacity:.9}
+.sband.o .bpeb{background:radial-gradient(circle at 35% 30%,#3aa684,#0f5c4a 60%,#0a3e32)}
+.sband.g .bpeb,.sband.w .bpeb{background:radial-gradient(circle at 35% 30%,#fcd29e,#f28a30 55%,#c85d12)}
+.bk{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:15px;padding:4px 14px;border-radius:999px;background:rgba(255,255,255,.2);margin-bottom:12px}
+.sband.w .bk{background:var(--sage);color:light-dark(#0f5c4a,#9fd8c4)}
+.sband h2{font-size:clamp(30px,3.8vw,44px);display:flex;flex-wrap:wrap;align-items:center;gap:12px}
+.bi{font-size:18px;max-width:46em;margin:12px 0 0;opacity:.95}
+.bst{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:22px}
+.bst div{border-radius:20px;padding:12px 16px;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.25)}
+.sband.w .bst div{background:var(--glass2);border-color:var(--line)}
+.bst small{display:block;font-size:13px;opacity:.82}.bst b{display:block;font:800 21px/1.25 var(--hf);font-feature-settings:"calt" 0;margin-top:3px}
+.code3{display:inline-flex;gap:6px}.code3 i{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;font:700 26px 'Readex Pro';font-style:normal;color:#fff;box-shadow:0 10px 18px -8px rgba(0,0,0,.4),inset 0 2px 0 rgba(255,255,255,.35)}
+.stk{display:flex;flex-direction:column;gap:16px}
+.rings{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.rg{display:flex;align-items:center;gap:12px;padding:12px;border-radius:22px;background:color-mix(in srgb,var(--c) 7%,transparent);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--c) 18%,transparent)}
+.rsv{width:72px;height:72px;flex:none}
+.rg b{display:block;font-size:15px;line-height:1.35}.rg .num{display:block;font:800 22px var(--hf);color:var(--c);font-variant-numeric:tabular-nums}.rg .num small{font-size:14px;opacity:.7}.rg>div>small{display:block;font-size:13px;color:var(--muted)}
+.dual .dt{font-size:14px;color:var(--muted);font-weight:600}
+.feat{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(16px,3vw,28px);align-items:start;margin-top:22px;padding:clamp(20px,3vw,30px);border-radius:var(--r);background:var(--glass);box-shadow:var(--sh);border-inline-start:6px solid var(--c)}
+.fbadge{width:104px;height:104px;border-radius:32px;display:grid;place-content:center;text-align:center;color:#fff;background:linear-gradient(150deg,color-mix(in srgb,var(--c) 60%,#fff),var(--c) 60%,color-mix(in srgb,var(--c) 80%,#000));box-shadow:0 16px 26px -14px var(--c)}
+.fbadge b{font:700 46px/1 'Readex Pro'}.fbadge small{font-size:13px;opacity:.9}
+.fk{font-size:14px;color:var(--muted);font-weight:600}
+.g4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:16px}
+.ib h4{font-size:19px}.ib li::marker{color:var(--c,var(--orange))}
+.gc{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:16px;margin-top:16px}
+.grow{border-radius:var(--r);padding:clamp(20px,3vw,28px);background:linear-gradient(150deg,color-mix(in srgb,var(--c) 10%,var(--glass)),var(--glass));box-shadow:var(--sh)}
+.gh{display:flex;gap:12px;align-items:center;margin-bottom:10px}
+.steps{list-style:none;counter-reset:s;padding:0;margin:8px 0 0;display:grid;gap:10px}
+.steps li{counter-increment:s;display:grid;grid-template-columns:36px minmax(0,1fr);gap:12px;align-items:start;background:var(--glass2);border-radius:16px;padding:10px 12px}
+.steps li::before{content:counter(s);width:36px;height:36px;border-radius:12px;display:grid;place-items:center;background:var(--c);color:#fff;font:700 16px 'Readex Pro'}
+.pod{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:16px;margin-top:18px;align-items:start}
+.pc{border-radius:var(--r);background:var(--glass);box-shadow:var(--sh);padding:0 22px 20px;overflow:hidden;border-top:7px solid var(--c)}
+.ph{display:flex;align-items:center;gap:12px;margin:16px 0 10px}
+.rk{flex:none;width:50px;height:50px;border-radius:50%;display:grid;place-items:center;color:#fff;font:700 24px 'Readex Pro';background:linear-gradient(150deg,color-mix(in srgb,var(--c) 55%,#fff),var(--c));box-shadow:0 10px 18px -10px var(--c)}
+.ph small{color:var(--muted);font-size:13px}.ph h4{font-size:22px}.ph h4 span{color:var(--c);font-family:'Readex Pro';font-size:18px}
+.pc .lvl{display:flex;gap:8px;align-items:center}.pc .lvl .rico,.pl .rico{width:30px;height:30px;border-radius:10px}.pc .lvl .rico svg,.pl .rico svg{width:17px;height:17px}
+.pl{display:flex;align-items:center;gap:8px;margin-top:12px;font-size:15px}
+.kw.sm span{font-size:14px;padding:2px 12px}
+.kw.tint span{background:color-mix(in srgb,var(--c,#3d6fe0) 10%,transparent);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--c,#3d6fe0) 22%,transparent);font-size:14.5px}
+.combo{margin-top:16px}
+.g3.six{grid-template-columns:repeat(3,minmax(0,1fr))}@media(max-width:900px){.g3.six{grid-template-columns:1fr 1fr}}@media(max-width:600px){.g3.six{grid-template-columns:1fr}}
+.ind .ih{display:flex;align-items:center;gap:12px;margin-bottom:8px}.ind .ih h4{margin:0}.ind .ih b{font:800 20px var(--hf);color:var(--orink)}
+.lv{display:inline-flex;gap:4px}.lv i{width:22px;height:8px;border-radius:9px;background:light-dark(rgba(0,0,0,.1),rgba(255,255,255,.12))}.lv i.on{background:var(--gO)}
+.portrait{position:relative;margin-top:18px;border-radius:var(--r);padding:clamp(22px,3.4vw,36px);background:linear-gradient(150deg,light-dark(#ffffff,#1f2925),light-dark(#e9f1ea,#18231f));box-shadow:var(--sh);overflow:hidden}
+.portrait .qm{position:absolute;top:-34px;left:18px;font:800 190px/1 Georgia,serif;color:var(--orange);opacity:.18}
+.portrait>p{position:relative;font-size:clamp(19px,2.2vw,23px);line-height:1.8;margin:0;max-width:44em}.portrait b{color:light-dark(#0f5c4a,#8fd4bc)}
+.tri{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:20px;position:relative}
+.tri>div{display:flex;gap:12px;align-items:center;border-radius:20px;padding:12px 14px;background:var(--glass2);box-shadow:inset 0 0 0 1px var(--line)}
+.tri small{display:block;font-size:13px;color:var(--muted)}.tri b{font:800 19px/1.25 var(--hf);font-feature-settings:"calt" 0}
+.al{list-style:none;padding:0!important;margin:0;display:grid;gap:10px}.al li{display:grid;grid-template-columns:32px minmax(0,1fr);gap:10px;align-items:start}
+.al .rico{width:32px;height:32px;border-radius:50%}.al .rico svg{width:18px;height:18px}
+.coach .ch{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.coach .ch h3{flex:1}
+.coach h3 .rico,.coach .ch .rico{--c:#c25e10}
+.tl{margin-top:16px;display:grid}
+.tl>div{position:relative;display:grid;grid-template-columns:66px minmax(0,1fr);gap:16px;padding-bottom:14px}
+.tl>div:not(:last-child)::before{content:"";position:absolute;inset-inline-start:32px;top:66px;bottom:0;border-inline-start:2px dashed light-dark(rgba(194,94,16,.35),rgba(255,180,120,.3))}
+.tl .t{width:66px;height:66px;border-radius:50%;display:grid;place-content:center;text-align:center;color:#fff;background:var(--gO);box-shadow:0 10px 20px -10px rgba(200,93,18,.8);line-height:1}
+.tl>div:nth-child(even) .t{background:var(--gG);box-shadow:0 10px 20px -10px rgba(10,62,50,.8)}
+.tl .t b{font:700 22px 'Readex Pro'}.tl .t small{font-size:11px;opacity:.9;margin-top:2px}
+.tl .c{background:var(--glass);border-radius:20px;padding:14px 18px}.tl .c h4{margin-bottom:4px}
+@media(max-width:900px){.gc{grid-template-columns:1fr}.g4{grid-template-columns:1fr 1fr}}
+.g2>.fig{max-width:none;margin:0;display:flex;align-items:center;justify-content:center}.g2>.fig svg{max-width:460px;margin:0 auto}
+@media(max-width:600px){.rings{grid-template-columns:1fr}.feat{grid-template-columns:1fr}.fbadge{width:76px;height:76px;border-radius:24px}.fbadge b{font-size:34px}.tl>div{grid-template-columns:52px minmax(0,1fr);gap:12px}.tl .t{width:52px;height:52px}.tl .t b{font-size:18px}.tl>div:not(:last-child)::before{inset-inline-start:25px;top:52px}.code3 i{width:42px;height:42px;font-size:21px}.bst{grid-template-columns:1fr 1fr}.bst b{font-size:18px}.rcard .rose{display:none}}
+.pdfhost{font-size:17px}.pdfhost h1{font-size:58px}.pdfhost h2,.pdfhost .sband h2{font-size:40px}.pdfhost .rcard{padding:44px}.pdfhost .sband{padding:36px}.pdfhost .rcard .rose{display:block}
+.pdfhost .g2{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr)}.pdfhost .split{grid-template-columns:1fr 1fr}.pdfhost .gc{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr)}.pdfhost .g3.six{grid-template-columns:repeat(3,minmax(0,1fr))}.pdfhost .g4{grid-template-columns:repeat(4,minmax(0,1fr))}.pdfhost .rings{grid-template-columns:1fr 1fr}
+.pdfhost .bst{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}.pdfhost .bst b{font-size:21px}.pdfhost .feat{grid-template-columns:auto minmax(0,1fr)}.pdfhost .fbadge{width:104px;height:104px;border-radius:32px}.pdfhost .fbadge b{font-size:46px}.pdfhost .code3 i{width:52px;height:52px;font-size:26px}
+.pdfhost .tl>div{grid-template-columns:66px minmax(0,1fr);gap:16px}.pdfhost .tl .t{width:66px;height:66px}.pdfhost .tl .t b{font-size:22px}.pdfhost .tl>div:not(:last-child)::before{inset-inline-start:32px;top:66px}.pdfhost .plan>div{grid-template-columns:72px minmax(0,1fr);gap:14px}
+.pdfhost .sband.w,.pdfhost .pc,.pdfhost .feat,.pdfhost .tl .c{-webkit-backdrop-filter:none;backdrop-filter:none;background:#fff}
+.pdfhost{position:fixed;top:0;left:-12000px;width:1000px;color-scheme:light;background:#f1eee8;color:#1b2220}
+.pdfhost .sec{padding:0}.pdfhost .wrap{padding:0 28px}.pdfhost .wrap>*{margin-top:0!important;margin-bottom:0!important}
+.pdfhost .glass,.pdfhost .card,.pdfhost .box,.pdfhost .g2>div{-webkit-backdrop-filter:none;backdrop-filter:none;background:#fff}
+.pdfhost .rhead{padding:0}.pdfhost .kicker{display:flex}
+.rtools{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+footer{padding:30px 0 40px;color:var(--muted);font-size:15px;text-align:center}
+@media(max-width:900px){.hero .wrap{grid-template-columns:1fr}.scene{max-width:560px;margin:0 auto}.tests{grid-template-columns:1fr}.tcard{min-height:0}.form{grid-template-columns:1fr 1fr}.form .full{grid-column:1/-1}.g2,.send,.dgrid{grid-template-columns:1fr}.how{grid-template-columns:1fr}}
+@media(max-width:600px){body{font-size:16px}.form{grid-template-columns:1fr}.stats{gap:10px}.stats div{padding:14px}.stats b{font-size:32px}.split{grid-template-columns:1fr}.plan>div{grid-template-columns:1fr;gap:4px}.brand small{display:none}.navbar{padding-inline-start:10px}.navb{padding:8px 14px}.rcard .pebble{width:90px;height:90px}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap"><div class="navbar">
+<button class="brand" id="home" aria-label="الصفحة الرئيسية"><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><defs><linearGradient id="lg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#238a6b"/><stop offset="1" stop-color="#0a3e32"/></linearGradient></defs><circle cx="20" cy="20" r="19" fill="url(#lg1)"/><path d="M20 7 L24.5 20 L20 33 L15.5 20Z" fill="#f59a45"/><path d="M20 20 L24.5 20 L20 33 L15.5 20Z" fill="#fff"/></svg><span>بوصلة <small>اكتشف نفسك</small></span></button>
+<nav id="nav"></nav>
+</div></div></header>
+<main id="app"><div class="wrap band">جارٍ التحميل…</div></main>
+<footer><div class="wrap">بوصلة — مقاييس هيرمان وديسك وهولاند · النتائج وصفية للنقاش والتطوير وليست تشخيصاً نهائياً · <button class="link" id="coachLink">دخول المدرب</button></div></footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>
+/* ===== محتوى التفسير والتقارير ===== */
+const HQ={
+A:{name:'المفكّر المنطقي التحليلي',short:'المنطقي',pos:'الربع العلوي الأيسر',color:'#3d6fe0',kw:['الحقائق','الأرقام','التحليل','المنطق','الدليل'],
+desc:'يرى العالم من خلال الحقائق والأرقام. يسأل دائماً «ماذا؟» و«لماذا؟»، ويحب أن يفكك المشكلة إلى أجزائها ليصل إلى السبب الحقيقي. قراراته مبنية على الدليل لا على الانطباع.',
+str:['تحليل المشكلات المعقدة والوصول إلى جذورها','اتخاذ قرارات موضوعية بعيدة عن الانفعال','التعامل بارتياح مع الأرقام والتقنية والبيانات','الوضوح والحزم في الرأي','التقييم النقدي للأفكار والادعاءات'],
+blind:['قد يبدو للآخرين جافاً أو بارداً عاطفياً','يقلل أحياناً من قيمة المشاعر والعلاقات في القرار','يتردد في الحسم عندما تكون المعلومات ناقصة','قد ينتقد أفكار الآخرين قبل أن يسمعها كاملة'],
+learn:['الشرح المنطقي المتسلسل والحجج المدعومة بالأدلة','الأرقام والرسوم البيانية والحالات الواقعية','الكتب والمراجع المتخصصة','حل المسائل والتمارين التحليلية'],
+comm:['ابدأ بالخلاصة ثم الدليل','كن مختصراً ودقيقاً، وتجنب المبالغة','قدّم أرقاماً ومصادر عند الإقناع'],
+fields:['الهندسة','البرمجة وعلوم البيانات','المالية والاستثمار','الطب والصيدلة','القانون والتدقيق'],
+grow:['اسأل شخصاً قريباً كل يوم «كيف تشعر حيال هذا؟» واستمع دون تحليل','جرّب أن تتخذ قراراً صغيراً بالحدس ثم راقب النتيجة','شارك في عمل تطوعي يتطلب التعاطف المباشر مع الناس'],
+q:['ما القرار الذي تؤجله الآن لأنك تنتظر معلومات أكثر؟ وما الذي يكفيك لتحسم؟','ما الذي يهمك في حياتك ولا يمكن قياسه بالأرقام؟','متى شعرت أن منطقك كان صحيحاً لكن الناس لم يتقبلوه؟ ماذا كان ينقص؟']},
+B:{name:'المنظّم الإجرائي',short:'التنظيمي',pos:'الربع السفلي الأيسر',color:'#1f8a66',kw:['التخطيط','التنظيم','التفاصيل','الانضباط','الأمان'],
+desc:'يحب أن يعرف «كيف» ستُنجز الأمور خطوة بخطوة. يصنع النظام من الفوضى، ويضمن أن الأفكار تتحول إلى خطط قابلة للتنفيذ وتكتمل في وقتها.',
+str:['التخطيط المفصّل وتحويل الأهداف إلى خطوات','الالتزام بالمواعيد وإنجاز المهام حتى النهاية','الدقة والانتباه للتفاصيل','الموثوقية العالية؛ يعتمد عليه الآخرون','تقدير المخاطر والعواقب قبل الإقدام'],
+blind:['قد يتضايق من التغيير المفاجئ أو الغموض','يميل إلى الحذر الزائد فيفوّت بعض الفرص','قد ينشغل بالتفاصيل عن الصورة الكبيرة','قد يبدو متصلباً في الإجراءات'],
+learn:['خطة واضحة للدرس وأهداف محددة','خطوات متسلسلة وتطبيق عملي متدرج','ملخصات منظمة وقوائم مراجعة','بيئة هادئة ومواعيد ثابتة'],
+comm:['وضّح الخطوات والمواعيد والتوقعات','تجنب التغييرات المفاجئة، وامنحه وقتاً للتهيؤ','التزم بما تعد به'],
+fields:['الإدارة والعمليات','المحاسبة والمالية','إدارة المشاريع','الهندسة التطبيقية','الجودة والسلامة'],
+grow:['خصص وقتاً أسبوعياً لتجربة شيء جديد بلا خطة مسبقة','اكتب ثلاث أفكار «مجنونة» لحل مشكلة قبل أن تختار الحل العملي','تدرّب على تقبّل خطة جيدة بنسبة ٨٠٪ والانطلاق بها'],
+q:['ما التغيير الذي تقاومه الآن؟ وما أسوأ ما يمكن أن يحدث لو قبلته؟','أين يخدمك حرصك؟ وأين يعطّلك؟','لو كانت لديك خطة لمستقبلك بعد خمس سنوات، ما أول ثلاث خطوات فيها؟']},
+C:{name:'المتواصل الشعوري',short:'الشعوري',pos:'الربع السفلي الأيمن',color:'#e25a4e',kw:['العلاقات','التعاطف','التواصل','الفريق','المشاعر'],
+desc:'يرى العالم من خلال الناس. يلتقط مشاعر الآخرين واحتياجاتهم بسرعة، ويجد معناه في المساعدة والتواصل وبناء العلاقات. يسأل دائماً «مَن؟» و«كيف سيشعرون؟».',
+str:['بناء العلاقات والمحافظة عليها','التعاطف وفهم احتياجات الآخرين','العمل بروح الفريق وتحفيز الآخرين','التواصل والتعبير والإقناع العاطفي','الإصغاء الجيد ومساندة من يمر بصعوبة'],
+blind:['قد يصعب عليه قول «لا» فيُرهق نفسه','يتأثر بالنقد ويأخذه بشكل شخصي','قد يقدّم رضا الناس على جودة القرار','قد يتجنب المواجهة الضرورية'],
+learn:['النقاش والعمل في مجموعات','القصص والتجارب الشخصية','معلم يبني علاقة ودودة معه','الربط بين المعلومة وأثرها على الناس'],
+comm:['ابدأ بالعلاقة قبل المهمة','أظهر التقدير لجهده ومشاعره','قدّم النقد بلطف وفي جلسة خاصة'],
+fields:['التعليم والتدريب','الإرشاد والعلاج النفسي','التمريض والرعاية الصحية','الموارد البشرية','العمل الاجتماعي والتطوعي'],
+grow:['تدرّب على قول «لا» بلطف مرة كل أسبوع','قبل أي قرار مهم اكتب الحقائق وحدها في عمود مستقل','اطلب تغذية راجعة صريحة وتعامل معها كمعلومة لا كحكم عليك'],
+q:['متى قلت «نعم» وأنت تريد أن تقول «لا»؟ ما الذي منعك؟','مَن الأشخاص الذين يمنحونك الطاقة؟ ومن يستنزفها؟','كيف تتخذ القرار عندما يتعارض ما تريده مع ما يريده الآخرون؟']},
+D:{name:'المبدع التخيّلي',short:'الإبداعي',pos:'الربع العلوي الأيمن',color:'#f0a030',kw:['الرؤية','الأفكار','الحدس','التجريب','الصورة الكبيرة'],
+desc:'يرى الصورة الكبيرة والمستقبل قبل غيره. يسأل دائماً «ماذا لو؟». تتدفق لديه الأفكار الجديدة، ويحب التجريب وكسر الروتين، ويعتمد على حدسه كثيراً.',
+str:['توليد الأفكار الجديدة والحلول غير المألوفة','رؤية الصورة الكبيرة والاتجاهات المستقبلية','الجرأة والمغامرة وتقبّل المخاطرة','المرونة والتكيف مع التغيير','الربط بين أشياء تبدو بعيدة عن بعضها'],
+blind:['قد يبدأ مشاريع كثيرة ولا يكملها','يملّ من الروتين والتفاصيل','قد يبدو غير منظم أو غير متوقع','قد يتخذ قرارات متسرعة بالحدس فقط'],
+learn:['التعلم بالتجربة والاكتشاف','الصور والخرائط الذهنية والقصص الملهمة','الحرية في اختيار طريقة التعلم','المشاريع المفتوحة والعصف الذهني'],
+comm:['ابدأ بالفكرة الكبيرة والهدف','امنحه مساحة للاقتراح والتجريب','تجنب الإغراق في التفاصيل في البداية'],
+fields:['التصميم والإعلام','ريادة الأعمال','التسويق والإعلان','الابتكار وتطوير المنتجات','العمارة والفنون'],
+grow:['اختر فكرة واحدة فقط هذا الشهر وأكملها حتى النهاية','استخدم قائمة مهام يومية من ثلاث نقاط فقط','قبل أي قرار كبير اكتب ثلاثة أدلة تؤيد حدسك'],
+q:['كم مشروعاً بدأته ولم تكمله؟ ما الذي يجعلك تتوقف عادة؟','لو نجحت فكرتك الكبرى، كيف ستبدو حياتك بعد خمس سنوات؟','مَن الشخص المنظّم الذي يمكن أن يكون شريكك لتحويل أفكارك إلى واقع؟']}
+};
+const HPAIR={
+AB:{n:'الواقعي المنظّم',t:'يجمع بين التحليل والتنظيم؛ عملي وواقعي ودقيق، يحوّل المعطيات إلى خطط محكمة وينجز بإتقان. يحتاج إلى تنمية الجانب الإنساني والإبداعي ليصبح أكثر مرونة.'},
+AC:{n:'المحلّل المتعاطف',t:'يجمع بين عقل يحلل وقلب يتعاطف؛ يستطيع أن يفهم المشكلة منطقياً ويراعي أثرها على الناس. نمط نادر يصلح للإرشاد المبني على الدليل والطب والإدارة الإنسانية.'},
+AD:{n:'الاستراتيجي المفكّر',t:'يجمع بين المنطق والخيال؛ يفكر بعمق ويرى المستقبل، ويحب الأفكار الكبيرة القابلة للتبرير. يحتاج إلى من يتابع التفاصيل وإلى الانتباه لمشاعر الفريق.'},
+BC:{n:'المنفّذ الداعم',t:'يجمع بين التنظيم والاهتمام بالناس؛ موثوق ودافئ، يحافظ على استقرار الفريق ويرعى من حوله بخطوات عملية. يحتاج إلى مزيد من الجرأة والتفكير النقدي.'},
+BD:{n:'المبتكر العملي',t:'يجمع بين الخيال والتنظيم؛ قادر على أن يحلم ثم يخطط لحلمه. قد يعيش صراعاً داخلياً بين حب التغيير وحب النظام، وإذا أدار هذا التوازن صار منفّذاً مبدعاً.'},
+CD:{n:'المبدع الإنساني',t:'يجمع بين الخيال والمشاعر؛ ملهم ومتحمس، يحرك الناس بأفكاره ورؤيته، ويبدع في التواصل والفنون والتعليم. يحتاج إلى التنظيم والتحليل لتثبيت إنجازاته.'}
+};
+const DQ={
+D:{name:'القيادي الحاسم',letter:'D',en:'Dominance',color:'#e25a4e',kw:['النتائج','التحدي','السرعة','الحسم'],
+desc:'شخص مباشر وسريع، يركز على النتائج ويحب التحدي والسيطرة على الموقف. يتخذ القرار بسرعة ويكره البطء والتردد.',
+str:['الحسم واتخاذ القرار تحت الضغط','قيادة المبادرات وتحمّل المسؤولية','الجرأة في مواجهة التحديات','التركيز على الإنجاز والنتائج'],
+need:['التحدي والإنجاز','الصلاحيات والاستقلالية','النتائج السريعة الملموسة'],
+fear:['فقدان السيطرة','أن يُستغل أو يبدو ضعيفاً'],
+stress:'يصبح متسلطاً أو نافد الصبر، وقد يتجاهل مشاعر الآخرين.',
+env:'بيئة تنافسية فيها أهداف واضحة وصلاحيات واسعة وحرية في التنفيذ.',
+dev:['الإصغاء قبل الحكم','مراعاة مشاعر الآخرين عند الحسم','التمهل في القرارات الكبيرة'],
+coach:'كن مباشراً وسريعاً، ركّز على الأهداف والنتائج، وقدّم له خيارات بدلاً من الأوامر. تحدَّه بأسئلة قوية.'},
+I:{name:'المؤثّر المتحمّس',letter:'I',en:'Influence',color:'#f0a030',kw:['الحماس','الإقناع','العلاقات','التفاؤل'],
+desc:'اجتماعي ومتفائل، يحب الناس والظهور، ويؤثر في من حوله بحماسه وكلامه. يحفّز الآخرين ويحب الأجواء المرحة.',
+str:['الإقناع والتأثير','بناء العلاقات بسرعة','التحفيز وبث الحماس','الإلقاء والتواصل'],
+need:['التقدير والاعتراف','التفاعل مع الناس','الحرية من التفاصيل الروتينية'],
+fear:['الرفض الاجتماعي','فقدان القبول والشعبية'],
+stress:'يصبح كثير الكلام وغير منظم، وقد يبالغ في الوعود.',
+env:'بيئة اجتماعية مرحة، فيها عمل جماعي وظهور وتقدير علني.',
+dev:['متابعة التفاصيل حتى النهاية','إدارة الوقت والالتزام بالوعود','الاستماع أكثر من الحديث'],
+coach:'اجعل الجلسة ودودة وحيوية، امدح إنجازاته، واستخدم القصص. ساعده على كتابة خطوات محددة وموعد متابعة.'},
+S:{name:'الداعم المستقر',letter:'S',en:'Steadiness',color:'#1f8a66',kw:['الثبات','التعاون','الولاء','الانسجام'],
+desc:'هادئ ومتعاون ووفي، يقدّم العلاقات والانسجام، ويحب البيئة المستقرة والأدوار الواضحة. مرن مع الآخرين ومستعد للمساعدة.',
+str:['الصبر والهدوء','التعاون والعمل ضمن الفريق','الإصغاء والمساندة','الولاء والثبات على الالتزام'],
+need:['الأمان والاستقرار','علاقات طيبة وتقدير صادق','وقت كافٍ للتكيف مع التغيير'],
+fear:['فقدان الأمان','الصراع وخسارة العلاقات'],
+stress:'ينسحب ويجامل ويُخفي رأيه، وقد يتردد في المواجهة.',
+env:'بيئة متعاونة هادئة، أدوارها واضحة، وتغييراتها تدريجية.',
+dev:['التعبير عن الرأي بوضوح','تقبّل التغيير كفرصة','قول «لا» عند الحاجة'],
+coach:'خذ وقتك في بناء الثقة، تحدث بهدوء، واسأله عن رأيه مباشرة لأنه قد لا يبادر. قسّم التغييرات إلى خطوات صغيرة.'},
+C:{name:'الملتزم الدقيق',letter:'C',en:'Conscientiousness',color:'#3d6fe0',kw:['الدقة','الأنظمة','الجودة','التأني'],
+desc:'متأنٍ ودقيق، يحترم الأنظمة والإجراءات، ويحب إتقان العمل الواحد قبل الانتقال لغيره. يفضل التطور المتدرج على القفزات المفاجئة.',
+str:['الدقة والانتباه للتفاصيل','الالتزام بالأنظمة والمعايير','التركيز وإكمال المهمة','الهدوء والاتزان'],
+need:['معايير وتوقعات واضحة','وقت كافٍ لإتقان العمل','منطق واضح خلف التعليمات'],
+fear:['الخطأ والنقد','الفوضى والغموض'],
+stress:'ينغلق على نفسه ويصبح ناقداً أو مثالياً، ويؤجل القرار طلباً للكمال.',
+env:'بيئة منظمة، معاييرها واضحة، والجودة فيها مقدّمة على السرعة.',
+dev:['تقبّل الخطأ كجزء من التعلم','المرونة عند تغير الظروف','الحسم عندما تكفي المعلومات'],
+coach:'كن منظماً ومستعداً، قدّم المعلومة بدقة وتسلسل، وامنحه وقتاً للتفكير قبل الإجابة. تجنب الضغط العاطفي.'}
+};
+const DPAIR={
+DI:'قائد ملهم: يجمع الحسم مع الحماس، يحرك الناس نحو الهدف بسرعة. انتبه للاندفاع وإهمال التفاصيل.',
+DS:'قائد ثابت: حازم في الهدف وهادئ في الأسلوب، يقود بإصرار ويحافظ على فريقه. قد يتأرجح بين الحسم والمجاملة.',
+CD:'منجز دقيق: يريد النتائج ولكن بجودة عالية، صارم مع نفسه ومع الآخرين. يحتاج إلى مرونة ودفء أكثر.',
+IS:'صديق الجميع: دافئ ومحبوب، يجيد العلاقات والدعم والتحفيز. يحتاج إلى الحزم وقول «لا».',
+CI:'المقنع المنظم: يجمع بين الحضور الاجتماعي والحرص على الجودة؛ يقدّم الأفكار بأسلوب جذاب ومدروس.',
+CS:'المتقن الهادئ: صبور ودقيق ووفي، يُعتمد عليه في العمل المتقن والمستقر. يحتاج إلى الجرأة وتقبّل التغيير.'
+};
+const RQ={
+R:{name:'الواقعي',en:'Realistic',color:'#c97a45',
+desc:'يحب العمل باليدين مع الأدوات والآلات والأشياء الملموسة، ويفضّل النتائج التي يراها أمامه على النقاشات النظرية.',
+traits:['عملي','مستقل','يحب الحركة والميدان','صريح ومباشر'],env:'الورش والمصانع والميدان والمختبرات التطبيقية',
+majors:['الهندسة الميكانيكية والكهربائية','التقنية الصناعية','علوم الطيران','الزراعة والبيئة','العلوم العسكرية والأمنية'],
+careers:['مهندس ميدان','فني صيانة طائرات','فني طاقة متجددة','مشغّل أنظمة صناعية','مقاول','فني روبوتات']},
+I:{name:'الباحث',en:'Investigative',color:'#3d6fe0',
+desc:'يحب الفهم والتحليل وحل الألغاز العلمية. فضولي، يقرأ ويبحث ويجرّب ليعرف «لماذا» تحدث الأشياء.',
+traits:['فضولي','تحليلي','مستقل في التفكير','دقيق'],env:'المختبرات ومراكز البحث والجامعات وفرق التقنية',
+majors:['الطب والعلوم الصحية','علوم الحاسب والذكاء الاصطناعي','الفيزياء والكيمياء والأحياء','الرياضيات والإحصاء','الصيدلة'],
+careers:['طبيب','باحث علمي','عالم بيانات','مهندس ذكاء اصطناعي','صيدلي','أخصائي أمن سيبراني']},
+A:{name:'الفنّي',en:'Artistic',color:'#8a6ad6',
+desc:'يحب التعبير والإبداع والجمال، ويفضّل البيئات الحرة غير المقيدة. يعبّر عن نفسه بالكتابة أو الرسم أو الصوت أو التصميم.',
+traits:['مبدع','حساس','مستقل','يحب الأصالة والتميز'],env:'الاستوديوهات والإعلام ووكالات التصميم والمسرح',
+majors:['التصميم الجرافيكي والداخلي','العمارة','الإعلام والاتصال','اللغة العربية والآداب','الفنون البصرية'],
+careers:['مصمم جرافيك','مصمم تجربة مستخدم','صانع محتوى','كاتب ومؤلف','مصوّر','مخرج']},
+S:{name:'الاجتماعي',en:'Social',color:'#e0698f',
+desc:'يحب مساعدة الناس وتعليمهم وإرشادهم. يجد معناه في خدمة الآخرين ويتقن الحديث والتعامل مع مختلف الشخصيات.',
+traits:['متعاون','متعاطف','صبور','يحب الخدمة'],env:'المدارس والمستشفيات والجمعيات ومراكز التدريب',
+majors:['التربية والتعليم','علم النفس','الخدمة الاجتماعية','التمريض والعلاج الطبيعي','الدراسات الإسلامية'],
+careers:['معلم','مرشد طلابي','أخصائي نفسي','مدرب وكوتش','ممرض','أخصائي موارد بشرية']},
+E:{name:'المبادر',en:'Enterprising',color:'#f28a30',
+desc:'يحب القيادة والإقناع والمنافسة وتحقيق الأهداف. طموح، يحب التأثير في الناس واتخاذ القرارات وصناعة الفرص.',
+traits:['طموح','واثق','مقنع','يحب المخاطرة المحسوبة'],env:'الشركات والأسواق والمؤسسات القيادية وريادة الأعمال',
+majors:['إدارة الأعمال','التسويق','القانون','ريادة الأعمال','العلاقات العامة'],
+careers:['رائد أعمال','مدير مشاريع','مسوّق رقمي','محامٍ','مدير مبيعات','مستشار إداري']},
+C:{name:'التنظيمي',en:'Conventional',color:'#2a9d8a',
+desc:'يحب النظام والدقة والعمل بالبيانات والسجلات وفق إجراءات واضحة. يرتاح للمهام المحددة والمسؤوليات المنظمة.',
+traits:['منظم','دقيق','ملتزم','موثوق'],env:'البنوك والإدارات والمكاتب المالية والجهات الحكومية',
+majors:['المحاسبة','نظم المعلومات الإدارية','المالية والمصرفية','الإحصاء','سلاسل الإمداد واللوجستيات'],
+careers:['محاسب','مدقق مالي','محلل بيانات','أخصائي مشتريات','مدير مكتب','أخصائي امتثال']}
+};
+const RPAIR={RI:['مهندس ميكانيكا','فني مختبر','مهندس طيران','مطوّر أنظمة مدمجة','فني أشعة'],RA:['مصمم داخلي','مصوّر','مصمم منتجات','معماري','فني مونتاج'],RS:['مدرب لياقة','أخصائي علاج طبيعي','مسعف','مدرب مهني تقني','ضابط دفاع مدني'],RE:['مدير مشاريع إنشائية','مقاول','طيّار','مدير عمليات ميدانية','رائد أعمال صناعي'],RC:['فني صيانة طائرات','مسّاح','مراقب جودة','فني شبكات','أخصائي سلامة مهنية'],IA:['مصمم تجربة مستخدم','مهندس معماري','مطوّر ألعاب','كاتب علمي','أخصائي تصوير طبي'],IS:['طبيب','صيدلي','أخصائي نفسي','أخصائي تغذية','معلم علوم'],IE:['مستشار إداري','محلل استثمار','رائد أعمال تقني','مدير منتج','محامٍ'],IC:['محلل بيانات','مدقق حسابات','مبرمج','أخصائي أمن سيبراني','خبير اكتواري'],AS:['معلم لغة وأدب','مصمم تعليمي','مذيع','كاتب محتوى','معالج بالفن'],AE:['مدير إبداعي','مسوّق رقمي','مخرج','صانع محتوى','مصمم أزياء'],AC:['مصمم جرافيك','مصمم واجهات','محرر ومدقق لغوي','أخصائي متاحف','منسق إنتاج إعلامي'],SE:['مدير موارد بشرية','مدير مدرسة','أخصائي علاقات عامة','مدرب قيادة','مسؤول تنمية مجتمع'],SC:['أخصائي اجتماعي','مرشد طلابي','ممرض','أخصائي شؤون طلاب','منسق خدمة عملاء'],EC:['محاسب إداري','مدير مالي','مدير سلاسل إمداد','مصرفي','مدير مكتب تنفيذي']};
+const HEX='RIASEC';
+const ALIGN={A:'IRC',B:'CR',C:'S',D:'AE'};
+const DALIGN={D:'E',I:'ES',S:'SC',C:'CIR'};
+
+</script>
+<script>
+{
+/* ===== الإعدادات: عند النشر خارج Claude ضع رابط Google Apps Script ورقم واتساب المدرب ===== */
+const CONFIG={endpoint:'',coachWhatsApp:'',coachName:''};
+const IT={"H":[["A","حرصي على الدقة والحقائق قد يجعلني في نظر الآخرين جاف المشاعر"],["C","أعمل مع الآخرين عن طيب نفس من أجل هدف مشترك"],["A","أدرك الأرقام وأتصورها وأعي دلالاتها ولي القدرة على حسابها وتطويعها لما أرغب"],["C","لدي القدرة على توقع احتياجات الآخرين ومن ثم مراعاتها"],["D","أدرك الكثير من الأشياء بالحدس والبديهة دون التفكير العميق فيها"],["B","حذر وحريص وأهتم بالعواقب كثيرا"],["C","أجمل اللحظات هي اللحظات التي أسعد فيها الآخرين"],["D","أتحمس للأهداف وأكرس لها وقتي وجهدي كله"],["A","أستطيع أن أحدد سبب المشكلة عند حدوثها وأحللها ثم أجد لها الحل المناسب"],["B","لا يمكن أن أصبر على الفوضى بل أرتب وأنظم كل الأمور والأشياء الخاصة والعامة"],["C","لدي القدرة على تنمية العلاقات مع الآخرين والمحافظة عليها والتواصل معها"],["D","المال عندي للإنفاق ويصعب علي جمعه"],["A","لست بخيلا ولكني لا أصرف شيئاً من مالي إلا بعد تحليل ودراسة متأنية لمدى أهمية الأمر لي"],["D","أكره الروتين وأحب التغيير دائماً"],["B","أحافظ على أغراضي وممتلكاتي بطريقة منظمة ومرتبة"],["D","يقول بعض الناس عني ( أنت مندفع ولا يمكن توقع أفعالك )"],["A","أعتبر نفسي أسير بوضوح إلى هدفي الذي قررته"],["B","أنفذ الأمور دائما خطوة بخطوة وأتمتع بالدقة في عملي"],["C","أعتبر أن علاقتي الطيبة مع الآخرين هي أعز ما أملك"],["B","أميل للفعل أكثر من ميلي للتأمل والتفكير والتنظير"],["C","مستعد للخدمة وتقديم نفسي للآخرين متى احتاجوا إلى ذلك"],["A","أجد نفسي أفكر وأستنتج بعيداً عن العاطفة والمشاعر"],["B","يعتمد عليّ الآخرون ويثقون في إنجازي وإخلاصي"],["C","أحب التحدث مع الآخرين عن مشاعري وقصصي"],["D","تستهويني الأفكار غير الاعتيادية والتي يسميها الآخرون أفكار مجنونة"],["A","لدي قدرة عالية على تعليل الأحداث واستنتاج آثارها المنطقية"],["B","لدي القدرة على مواصلة العمل حتى إنجازه"],["C","أجيد بث الحماس في همم الآخرين"],["A","أمتلك معرفة مميزة بالمواضيع العلمية والتقنية"],["C","أعتبر نفسي عطوفا ولطيفا وآنس بالآخرين وأساعدهم متى احتاجوا"],["D","أحب العمل في أكثر من شيء في وقت واحد"],["C","أراقب وجوه الآخرين لا إراديا عندما يتحدثون إلى"],["D","كثيرا ما تراودني الأفكار الجديدة"],["B","لا أحب أن يقاطع أحد نمطي الروتيني"],["B","أشعر بارتياح أثناء أدائي لأعمال التصنيف والترتيب والتنظيم"],["D","أهتم عادة بالصورة العامة ولا أدقق في التفاصيل"],["A","أعتقد أن العمل أهم بكثير من المشاعر الإنسانية"],["A","يفضل الآخرون أن أتولي زمام القيادة"],["B","أدون التزاماتي الاجتماعية في مفكرتي الخاصة وأحرص على القيام بها"],["D","أتمتع بروح الدعابة التي قد توقعني في مشاكل"],["D","أميل في حكمي على الأشياء على حدسي وتوقعاتي أكثر من ميلي إلى الدقة والتحليل"],["B","أفضِّل تعليمات محددة على أن يترك الأمر بلا تعليمات محددة وواضحة"],["C","يصفني الناس بأني عاطفي"],["B","يصفني الناس بأني حريص ( أو ) حذر ( أو ) منضبط"],["D","يصفني الناس بأني مغامر"],["A","يصفني الناس بأني حازم ( أو ) عقلاني"],["B","أحب معرفة التفاصيل وخطوات أي عمل سأقوم به"],["D","لا أحب الأنظمة والقوانين وأشعر بأنها تقيدني"],["C","أحب الشعر ( أو ) القصص ( أو ) التواصل مع الآخرين"],["A","أشعر بأنه يجب أن تنفذ القوانين والعقوبات بحزم وبدون عاطفة أو مجاملات"],["A","لا أحب الأشياء المحتملة أو التي لا يمكن توقع نتائجها ( غير مضمونة ولا تستند للأدلة )"],["C","أحب مساعدة الآخرين وإعطائهم من وقتي ومالي وجهدي"],["B","أحب التخطيط المفصّل لأي عمل سأقوم به"],["D","عند شرائي لجهاز جديد أحاول تشغيله بنفسي دون اللجوء إلى كتيب التشغيل"],["C","أحب الاستماع لمشاكل الآخرين ومساعدتهم"],["A","لدي القدرة في التعامل مع الأرقام ( أو ) الحسابات"]],"D":[["D","قيادي حريص على النتائج العملية"],["I","يستمتع بمخالطة الآخرين"],["C","من السهل توقع كيف يتصرف"],["S","يحب الأعمال التنفيذية التى فيها احتكاك بالناس"],["D","قوي الشخصية"],["I","محبوب وقيادي"],["C","يفضل البقاء في عمل واحد"],["S","محبوب وعلاقاته واسعة"],["D","يقبل التحدي"],["I","بارع في الإلقاء"],["C","صبور على العمل الدقيق والتفاصيل"],["S","لا يضايقه أن يراقبه رئيسه"],["D","سريع في اتخاذ القرار"],["I","يحفز من حوله"],["C","لا يحب كثرة التغييرات"],["S","حسن المعاشرة والكلام"],["D","يكسر التعليمات لمصلحة العمل"],["I","كثير الإنتاج وسريع الإنتاج من خلال الآخرين"],["C","لا يتشتت في أعمال كثيرة بل ينهي مهمة قبل البدء بأخرى"],["S","يقدم العلاقات ورضى الناس على الإنجاز"],["D","يحب أخذ المزيد من الصلاحيات"],["I","يترك انطباعاً جيداً لدى من يقابله لأول مرة"],["C","ولاؤه عالٍ للجهة التي يعمل فيها ويدافع عنها"],["S","مطيع لمن فوقه"],["D","لا تضايقه التغييرات الجذرية"],["I","يحب مساعدة الآخرين"],["C","لا يحب العجلة في العمل"],["S","يخشى الأخطاء حتى لا يعاتبه أحد"],["D","يفضل أن يدير العمل ويوجه الآخرين"],["I","يفضل أن يشاركه الآخرون في إدارة العمل"],["C","هادئ ومهدّئ للآخرين"],["S","يقف لتقييم العمل باستمرار"],["D","يبرز في الأنشطة الجماعية"],["I","مستمع جيد"],["C","يحب التطور المتدرج"],["S","يفكر بحذر حتى لا يخسر علاقاته"],["D","يحل المشاكل بحزم وبدون مراعاة للمشاعر"],["I","يخالف اللوائح بطرق ذكية"],["C","حريص على الالتزام بالأنظمة"],["S","مرن مع الآخرين"],["D","أوامره واضحة ومباشرة"],["I","يحرك الآخرين بدون أوامر واضحة"],["C","يحب الأنظمة لا الأوامر"],["S","لا تضايقه الأوامر"]],"HO":[["R","استعمال أدوات ورشة النجارة كالمنشار الكهربي والمخرطة."],["R","إصلاح السيارات والمعدات."],["R","الحصول على دورات تعليم تقنية مثل الفن الصناعي وغيرها."],["R","الحصول على دورات في الأعمال الخشبية والحفر على الخشب."],["R","الحصول على دورات في الرسم الميكانيكي."],["R","الحصول على دورات في ميكانيكا السيارات."],["R","العمل خارج المنزل."],["R","العمل مع ميكانيكي أو فني بارز."],["C","أنت إنسان منظم ومرتب."],["S","أنت بارع في مساعدة الآخرين وتوضيح المعلومات أو إمكانية التدريس لهم."],["S","أنت بارع ومبدع في تفسير الأشياء للآخرين."],["S","أنت تتمتع بفهم جيد للعلاقات الاجتماعية المختلفة."],["E","أنت رجل مبيعات جيد."],["E","أنت شخص طموح وحازم."],["S","أنت لديك مهارة في تهدئة الآخرين."],["E","أنت ماهر في جعل الناس يعملون وفق طريقتك."],["S","أنت ماهر في مساعدة الناس الذين يعانون من القلق أو المشكلات."],["E","أنت مناقش ومحاور جيد."],["A","تتصرف بأداءات ضمن فرقة أو مجموعة موسيقية."],["S","تتعامل مع الناس بصور أفضل من تعاملك مع الأشياء والأفكار."],["E","تتعلم خطط النجاح في مكاتب لإدارة الأعمال."],["E","تتمتع بمهارات تخطيط جيدة في حياتك."],["S","تجد سهولة في الحديث مع كل أنماط البشر."],["S","تحاول بسهولة الشرح أو التدريس والتعامل مع الكبار."],["I","تحب الدراسة والعمل النظري العلمي."],["I","تحب دراسة المشكلات الفكرية أو التقنية."],["C","تحتفظ بسجلات دقيقة للمصروفات."],["E","تحرص على حضور مؤتمرات للمبيعات."],["C","تحصل على دورات في الحساب التجاري."],["S","تحصل على دورات في العلاقات الإنسانية."],["A","تحصل على دورات في الفن."],["C","تحصل على دورات في المحاسبة."],["E","تحصل على دورات قصيرة في الإدارة أو القيادة."],["E","تدير أي عمل لك بمهارة عالية."],["R","ترتيب وتنظيم الأجهزة التكنولوجية والكهربائية."],["R","تركيب أشياء ميكانيكية."],["C","تريد الحصول على وظيفة مكتبية."],["S","تساعد الآخرين على حل مشاكلهم الخاصة."],["S","تساعد على تدريس الكبار وتقوم بالعمل معهم."],["E","تستطيع إدارة حملة مبيعات."],["C","تستطيع إدخال البيانات على جهاز الحاسب الآلي."],["R","تستطيع استبدال زيت أو إطار السيارة."],["C","تستطيع استخدام جهاز الإرسال التلقائي."],["I","تستطيع استعمال الحاسوب لدراسة مسألة أو مشكلة علمية."],["I","تستطيع استعمال جدول اللوغاريتمات."],["C","تستطيع استعمال جهاز بسيط لمعالجة البيانات."],["I","تستطيع استعمال مسائل الجبر في المشكلات الرياضية."],["R","تستطيع إصلاح وصيانة الأثاث المنزلي الخشبي."],["A","تستطيع الأداء كموسيقى بشكل منفرد."],["A","تستطيع التقاط الصور الجذابة."],["A","تستطيع التمثيل في عمل مسرحي."],["A","تستطيع العزف على آلة موسيقية."],["S","تستطيع العمل كمنظم لأمور الجيران."],["E","تستطيع إقناع الآخرين."],["R","تستطيع القيام بإصلاحات بسيطة في الأجهزة الكهربية."],["A","تستطيع القيام بالرسم واستخدام ألوان الماء والنحت والفحم وما إلى ذلك."],["C","تستطيع القيام ببعض الأعمال المكتبية الروتينية."],["I","تستطيع القيام بتجربة أو مسح علمي."],["A","تستطيع القيام بقراءة تفسيرية."],["A","تستطيع المشاركة في غناء ثنائي أو جماعي."],["C","تستطيع إنجاز الكثير من الأوراق في وقت قصير."],["S","تستطيع بسهولة مساعدة الصغار في التدريس أو الشرح لهم."],["C","تستطيع ترتيب ديونك وأرصدتك المالية."],["R","تستطيع تشييد أبنية خشبية بسيطة."],["A","تستطيع تصميم بعض الملابس أو الملصقات أو الأثاث."],["I","تستطيع تفسير معادلة كيميائية بسيطة."],["E","تستطيع تنظيم عمل الآخرين."],["A","تستطيع توليف أو تأليف الموسيقى."],["C","تستطيع حفظ وترتيب المراسلات والأوراق الأخرى."],["R","تستطيع عمل رسم بمقياس رسم."],["R","تستطيع طلاء حجرات المنزل."],["A","تستطيع كتابة التقارير والأحاديث."],["C","تستطيع كتابة الرسائل الخاصة بالأعمال الكتابية."],["I","تستطيع وصف وظيفة خلايا الدم البيضاء."],["S","تسعى الناس إليك للحديث عن مشكلاتهم."],["I","تسعى إلى الحصول على دورات في معامل الكيمياء."],["I","تسعى إلى الحصول على دورة في علوم الأحياء."],["S","تسعى إلى دراسة انحراف الشباب."],["E","تسعى إلى مقابلة القادة والرؤساء والتنفيذيين."],["I","تسعى للحصول على دورات في الفيزياء."],["E","تشارك في حملات سياسية أو انتخابية بمهارة عالية."],["E","تشرف بمهارة وكفاءة عالية على عمل الآخرين من زملائك."],["R","تشغيل أدوات أو آلات متحركة ميكانيكية."],["R","تشييد وصناعة أشياء من الخشب."],["C","تضع نظام لحفظ السجلات."],["E","تعرف كيف تكون قائد ناجح."],["S","تعمل أعمال متطوعة في جهات مختلفة أو جماعات اجتماعية."],["I","تعمل أو تتدرب في معمل تحاليل كيميائي بعد الدراسة أو في الإجازة الدراسية."],["S","تعمل بالتدريس والإشراف على أنشطة للمرضى العقليين."],["A","تعمل بكتابة روايات أو مسرحيات."],["C","تعمل بمكتب بعد الدراسة."],["C","تعمل بمهارة في تشغيل أجهزة المكتب."],["A","تعمل على توليف أو تركيب موسيقى من أي نوع."],["C","تعمل على فحص الأعمال الورقية لمعرفة الأخطاء."],["S","تعمل في جمعية خيرية في الإجازة الدراسية أو بعد انتهاء اليوم الدراسي."],["I","تعمل في معاونة المشاريع العلمية."],["I","تعمل في مكتب بحث أو مختبر بعد الدراسة."],["E","تعمل كاستشاري إداري أو تنظيمي لجماعة معينة."],["E","تعمل كقائد ماهر لأي جماعة أو فريق عمل."],["A","تعمل مع الموسيقى أو كاتب أو نحات موهوب بعد الدراسة أو في الإجازة."],["I","تفهم \" نصف العمر\" لعنصر مشع."],["I","تفهم دور العامل الوراثي في الوراثة."],["I","تفهم سبب عدم سقوط الأقمار الصناعية على سطح الأرض."],["I","تفهم نظريات الانفجار الكبير للكون."],["E","تقرأ الموضوعات ذات العلاقة بالأعمال القيادية والريادة."],["E","تقود أي مجموعة في إنجاز بعض الأهداف والأغراض."],["C","تقوم بالأعمال الحسابية أو حفظ الدفاتر."],["A","تقوم بالرسم للصور الشخصية أو صور أخرى."],["C","تقوم بتحديث السجلات والملفات في حياتك."],["R","تقوم بتشغيل أدوات تعمل بالطاقة مثل جهاز الحفر، أو السخان أو ماكينة الخياطة."],["A","تقوم بتصميمات أثاث أو ثياب أو ملصقات."],["C","تقوم بتعبئة الاستمارات بمهارة مثل (استمارة ضريبة الدخل والزكاة)."],["I","تقوم بدورة في الحسابات والرياضيات."],["A","تقوم بعمليات الرسم التخطيطي أو الرسم أو التلوين."],["C","تقوم بعمليات جرد المنتجات وما شابه ذلك."],["S","تقوم بقراءة الكتب أو الموضوعات المتعلقة بعلم الاجتماع."],["A","تقوم بقراءة الموضوعات الفنية أو الأدبية أو الموسيقية."],["I","تقوم بقراءة كتب أو مجلات علمية."],["S","تقوم بقراءة كتب وموضوعات تتعلق بمجال علم النفس."],["A","تكتب قصصاً أو شعر أو مقالات بصورة جيدة."],["A","تمارس موهبة الغناء أو الإنشاد الديني."],["S","تهتم بمقابلة التربويين المهنيين أو المعالجين النفسيين."],["E","لديك القدرة على الخطابة والحديث بطلاقة لفظية."],["I","لديك القدرة على كتابة تقرير علمي."],["E","لديك بعض مهارات وسمات القيادة."]],"J":[["R","ميكانيكي طائرات"],["I","خبير أرصاد جوية"],["S","داعية للإسلام خارج البلاد"],["C","مدقق في بنك"],["E","تاجر مضارب"],["A","شاعر"],["R","مشغل محطة كهربائية"],["I","مختص بالرياضيات"],["S","خبير في انحرافات الأحداث"],["C","مراقب جودة الإنتاج في مصنع"],["E","بائع أسهم و سندات"],["A","موسيقي"],["R","سائق جرافة"],["I","عالم في الكيمياء"],["S","إمام في جامع"],["C","مدير مرور"],["E","مخرج تلفزيوني"],["A","رسام إعلانات تجارية"],["R","مفتش إنشاء المباني"],["I","كاتب مقالات علمية"],["S","مدرس للمواد الاجتماعية"],["C","كاتب اختزال في محكمة"],["E","مدير شركة"],["A","منظم إخراج الموسيقى"],["R","مصمم آلات"],["I","عالم جيولوجيا"],["S","نائب مدير مدرسة في مدينة"],["C","خبير ضرائب"],["E","بائع عقارات"],["A","مدرب مسرحي"],["R","مقاول بناء"],["I","باحث في المجالات العلمية"],["S","عامل في مجال الطب العقلي"],["C","مقدر تكاليف"],["E","منظم للحفلات الرياضية"],["A","عازف موسيقى"],["R","رياضي محترف"],["I","عالم في الفلك"],["S","رئيس لجنة اجتماعية"],["C","ناسخ آلة"],["E","رئيس غرفة تجارة"],["A","كاتب روايات مسرحية"],["R","ضابط في الأمن"],["I","عالم في الأحياء"],["S","مدرس في مدرسة ثانوية"],["C","محاسب"],["E","مدير فندق"],["A","قائد فرقة موسيقية"],["R","رئيس تمديدات صحية ( موسرجيه )"],["I","مهندس تصميم الأدوات الإلكترونية"],["S","طبيب في علاج النطق"],["C","مراجع الميزانية"],["E","مدير مطعم"],["A","مؤلف أدبي"],["R","مساح أراضي"],["I","أخصائي علم نفس تربوي"],["S","مدرس تربية بدنية"],["C","إحصائي"],["E","بائع تذاكر سفر"],["A","بائع التحف الفنية"],["R","خبير في مقاومة الآفات الزراعية"],["I","رئيس تحرير مجلة علمية"],["S","ممرض"],["C","أمين صندوق"],["E","مدير دعاية"],["A","مغني في فرقة موسيقية"],["R","مهندس قطارات"],["I","عالم نبات"],["S","مدير مؤسسة خيرية"],["C","سكرتير"],["E","معلق سياسي في الإذاعة"],["A","مدير مسرح"],["R","كهربائي"],["I","عالم فيزياء"],["S","طبيب"],["C","كاتب جداول الرواتب"],["E","مدير مصنع"],["A","رسام كاريكاتير"],["R","ضابط في الجيش"],["I","مختص في علم الحيوان"],["S","عالم اجتماعي"],["C","مدير مكتب لصاحب مؤسسة"],["E","بائع جملة"],["A","مدير متحف فني"]]};
+const TESTS={
+H:{title:'مقياس هيرمان',sub:'أنماط التفكير',items:IT.H,cats:'ABCD',q:'هل تنطبق عليك هذه العبارة؟',mins:7,about:'يكشف الطريقة التي يفضّل بها دماغك التفكير والتعلّم واتخاذ القرار.',colors:['#3d6fe0','#1f8a66','#e25a4e','#f0a030']},
+D:{title:'مقياس ديسك',sub:'الأسلوب السلوكي',items:IT.D,cats:'DISC',q:'هل تصفك هذه الصفة؟',mins:5,about:'يكشف أسلوبك في التعامل مع الناس والمهام والضغوط.',colors:['#e25a4e','#f0a030','#1f8a66','#3d6fe0']},
+R:{title:'مقياس هولاند',sub:'الميول المهنية',items:IT.HO.map(x=>[x[0],x[1],0]).concat(IT.J.map(x=>[x[0],x[1],1])),cats:'RIASEC',q:['هل تميل إلى هذا أو تستطيعه؟','هل تجذبك هذه المهنة؟'],mins:18,about:'يكشف بيئات العمل والتخصصات والمهن الأقرب إلى ميولك.',colors:['#c97a45','#3d6fe0','#8a6ad6','#e0698f','#f28a30','#2a9d8a']}
+};
+const ORDER=['H','D','R'];const NACT=IT.HO.length;
+const STAGES=['المرحلة المتوسطة','المرحلة الثانوية','طالب جامعي','خريج','موظف','أخرى'];
+const $=s=>document.querySelector(s);const app=$('#app');
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const LS={get(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}},del(k){try{localStorage.removeItem(k)}catch(e){}}};
+let S=LS.get('bsl-progress-v1');let pick=new Set(['H','D','R']);let db=null,user=null,isOwner=false;
+function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove('on'),2400)}
+async function copy(txt){try{await navigator.clipboard.writeText(txt);toast('تم النسخ')}catch(e){toast('حدّد النص وانسخه يدوياً')}}
+const today=()=>{const d=new Date();return Math.round((Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())-Date.UTC(2025,0,1))/864e5)};
+const dayStr=n=>{const d=new Date(Date.UTC(2025,0,1)+n*864e5);return d.toLocaleDateString('ar-SA-u-ca-gregory-nu-latn',{timeZone:'UTC',day:'numeric',month:'long',year:'numeric'})};
+
+/* ===== التقييم ===== */
+function score(k,ans){const t=TESTS[k],s={},mx={},sa={},sj={};for(const c of t.cats){s[c]=0;mx[c]=0;sa[c]=0;sj[c]=0}
+t.items.forEach((it,i)=>{mx[it[0]]++;if(ans[i]){s[it[0]]++;if(it[2])sj[it[0]]++;else sa[it[0]]++}});
+const p={};for(const c of t.cats)p[c]=Math.round(100*s[c]/mx[c]);
+const rank=[...t.cats].sort((a,b)=>p[b]-p[a]||s[b]-s[a]||t.cats.indexOf(a)-t.cats.indexOf(b));return{s,mx,p,rank,sa,sj}}
+const hLevel=v=>v>=10?{n:1,t:'تفضيل قوي'}:v>=6?{n:2,t:'تفضيل متوسط'}:{n:3,t:'تفضيل منخفض'};
+function hPair(r){const k=[r.rank[0],r.rank[1]].sort().join('');return HPAIR[k]}
+function whole(r){return Object.values(r.s).every(v=>v>=9)}
+function discBlend(r){const a=r.rank[0],b=r.rank[1];const key=[a,b].sort().join('');return r.s[b]>=r.s[a]-2&&r.p[b]>=50?{key,a,b,text:DPAIR[key]}:{key:a,a,b:null}}
+function hexDist(a,b){const d=Math.abs(HEX.indexOf(a)-HEX.indexOf(b));return Math.min(d,6-d)}
+
+/* ===== ترميز النتيجة (يُرسل عبر واتساب) ===== */
+function packBits(a){const out=[];for(let i=0;i<a.length;i+=8){let b=0;for(let j=0;j<8;j++)if(a[i+j])b|=1<<j;out.push(b)}return out}
+function unpackBits(bytes,n){const a=[];for(let i=0;i<n;i++)a.push(bytes[i>>3]>>(i&7)&1);return a}
+function encode(r){const nm=[...new TextEncoder().encode(r.name)].slice(0,90);let mask=0;ORDER.forEach((k,i)=>{if(r.ans[k])mask|=1<<i});
+let b=[1,mask,r.age&255,r.stage&255,r.day>>8&255,r.day&255,nm.length,...nm];ORDER.forEach(k=>{if(r.ans[k])b.push(...packBits(r.ans[k]))});
+b.push(b.reduce((x,y)=>(x+y)&255,0));return'BSL1-'+btoa(String.fromCharCode(...b)).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'')}
+function decode(code){const m=String(code).match(/BSL1-([A-Za-z0-9_-]+)/);if(!m)return null;try{let s=m[1].replace(/-/g,'+').replace(/_/g,'/');while(s.length%4)s+='=';
+const b=[...atob(s)].map(c=>c.charCodeAt(0));const ck=b.pop();if(b.reduce((x,y)=>(x+y)&255,0)!==ck||b[0]!==1)return null;
+let i=7;const nl=b[6];const name=new TextDecoder().decode(new Uint8Array(b.slice(i,i+nl)));i+=nl;const ans={};
+ORDER.forEach((k,j)=>{if(b[1]&1<<j){const n=TESTS[k].items.length,L=Math.ceil(n/8);ans[k]=unpackBits(b.slice(i,i+L),n);i+=L}});
+return{name,age:b[2],stage:b[3],day:b[4]<<8|b[5],ans,code:m[0]}}catch(e){return null}}
+function hashId(s){let h=2166136261;for(const c of s){h^=c.charCodeAt(0);h=Math.imul(h,16777619)}return't'+(h>>>0).toString(36)+s.length.toString(36)}
+
+/* ===== الرسوم ===== */
+function herrSvg(r){const C=200,R=150,dirs={A:[-1,-1],D:[1,-1],C:[1,1],B:[-1,1]};const col={A:'#3d6fe0',B:'#1f8a66',C:'#e25a4e',D:'#f0a030'};
+const pt=(k,f)=>{const[x,y]=dirs[k];return[C+x*f*R/Math.SQRT2,C+y*f*R/Math.SQRT2]};
+let g=`<defs><clipPath id="hq"><rect x="20" y="20" width="360" height="360" rx="34"/></clipPath></defs><g clip-path="url(#hq)"><rect x="20" y="20" width="180" height="180" fill="${col.A}" opacity=".11"/><rect x="200" y="20" width="180" height="180" fill="${col.D}" opacity=".14"/><rect x="20" y="200" width="180" height="180" fill="${col.B}" opacity=".11"/><rect x="200" y="200" width="180" height="180" fill="${col.C}" opacity=".11"/></g>`;
+[1/3,2/3,1].forEach(f=>g+=`<circle cx="200" cy="200" r="${f*R}" fill="none" stroke="currentColor" stroke-opacity=".18" stroke-dasharray="${f<1?'4 5':''}"/>`);
+g+=`<line x1="20" y1="200" x2="380" y2="200" stroke="currentColor" stroke-opacity=".25"/><line x1="200" y1="20" x2="200" y2="380" stroke="currentColor" stroke-opacity=".25"/>`;
+const order=['A','D','C','B'];const pts=order.map(k=>pt(k,Math.max(.04,r.s[k]/14)));
+g+=`<polygon points="${pts.map(p=>p.join(',')).join(' ')}" fill="#f28a30" fill-opacity=".2" stroke="#f28a30" stroke-width="3" stroke-linejoin="round"/>`;
+order.forEach((k,i)=>g+=`<circle cx="${pts[i][0]}" cy="${pts[i][1]}" r="7" fill="${col[k]}" stroke="#fff" stroke-width="2"/>`);
+const lab={A:[100,50,'middle'],D:[300,50,'middle'],B:[100,370,'middle'],C:[300,370,'middle']};
+order.forEach(k=>{const[x,y,a]=lab[k];const isTop=y<100;g+=`<text x="${x}" y="${y}" text-anchor="${a}" font-family="Readex Pro" font-size="26" font-weight="700" fill="${col[k]}">${k}</text><text x="${x}" y="${isTop?y+22:y-30}" text-anchor="${a}" font-size="14" fill="currentColor" opacity=".8">${HQ[k].short} · ${r.s[k]}/14</text>`});
+g+=`<text x="200" y="14" text-anchor="middle" font-size="12" fill="currentColor" opacity=".55">الدماغ العلوي (التفكير المجرد)</text><text x="200" y="396" text-anchor="middle" font-size="12" fill="currentColor" opacity=".55">الدماغ السفلي (التطبيق والمشاعر)</text>`;
+return`<svg viewBox="0 0 400 400" role="img" aria-label="خريطة أنماط التفكير الأربعة">${g}</svg>`}
+function hexSvg(r){const C=200,R=140;const col=TESTS.R.colors;const ang=i=>(-90+i*60)*Math.PI/180;const P=(i,f)=>[C+Math.cos(ang(i))*R*f,C+Math.sin(ang(i))*R*f];
+let g='';[.25,.5,.75,1].forEach(f=>g+=`<polygon points="${[0,1,2,3,4,5].map(i=>P(i,f).join(',')).join(' ')}" fill="none" stroke="currentColor" stroke-opacity="${f==1?.35:.15}"/>`);
+[0,1,2,3,4,5].forEach(i=>{const[x,y]=P(i,1);g+=`<line x1="200" y1="200" x2="${x}" y2="${y}" stroke="currentColor" stroke-opacity=".12"/>`});
+const pts=[...HEX].map((c,i)=>P(i,Math.max(.04,r.p[c]/100)));
+g+=`<polygon points="${pts.map(p=>p.join(',')).join(' ')}" fill="#f28a30" fill-opacity=".2" stroke="#f28a30" stroke-width="3" stroke-linejoin="round"/>`;
+[...HEX].forEach((c,i)=>{const[x,y]=pts[i];g+=`<circle cx="${x}" cy="${y}" r="6" fill="${col[i]}" stroke="#fff" stroke-width="2"/>`;const[lx,ly]=P(i,1.22);const top3=r.rank.slice(0,3).includes(c);
+g+=`<text x="${lx}" y="${ly-4}" text-anchor="middle" font-family="Readex Pro" font-size="${top3?24:20}" font-weight="700" fill="${col[i]}">${c}</text><text x="${lx}" y="${ly+16}" text-anchor="middle" font-size="13" fill="currentColor" opacity=".8">${RQ[c].name} ${r.p[c]}٪</text>`});
+return`<svg viewBox="-10 -10 420 420" role="img" aria-label="سداسي هولاند للميول المهنية">${g}</svg>`}
+const rowBar=(label,val,max,color,sub)=>`<div class="rrow"><div class="top2"><span>${label}</span><span>${val}/${max}</span></div><div class="rbar"><i style="width:${Math.round(100*val/max)}%;background:linear-gradient(270deg,color-mix(in srgb,${color} 55%,#fff),${color})"></i></div>${sub?`<div class="lvl">${sub}</div>`:''}</div>`;
+const list=a=>`<ul>${a.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`;
+const box=(t,a,c)=>`<div class="box"><h4>${c?`<i class="sw" style="background:${c}"></i>`:''}${t}</h4>${Array.isArray(a)?list(a):`<p>${a}</p>`}</div>`;
+
+/* ===== عناصر التقرير ===== */
+const IC={star:'<path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.8l-5.2 2.8 1-5.8-4.3-4.1 5.9-.9z"/>',
+alert:'<path d="M12 4l9 16H3z"/><path d="M12 10v4M12 17.2v.1"/>',
+book:'<path d="M4 5.5C6.5 4.3 9.5 4.3 12 6c2.5-1.7 5.5-1.7 8-.5V19c-2.5-1.2-5.5-1.2-8 .5-2.5-1.7-5.5-1.7-8-.5z"/><path d="M12 6v13.5"/>',
+brief:'<rect x="3.5" y="7.5" width="17" height="12" rx="2.5"/><path d="M9 7.5V5.5a1.5 1.5 0 011.5-1.5h3A1.5 1.5 0 0115 5.5v2M3.5 12.5h17"/>',
+bolt:'<path d="M13 3L5 13.5h6L10 21l8-10.5h-6z"/>',
+shield:'<path d="M12 3.5l7 3v5c0 4.5-3 7.8-7 9-4-1.2-7-4.5-7-9v-5z"/>',
+wave:'<path d="M3 9c3-3 6 3 9 0s6 3 9 0M3 15c3-3 6 3 9 0s6 3 9 0"/>',
+home:'<path d="M4 11l8-6.5 8 6.5"/><path d="M6 9.5V20h12V9.5"/><path d="M10 20v-5h4v5"/>',
+sprout:'<path d="M12 21v-8"/><path d="M12 13c0-4 3-6.5 7.5-6.5 0 4.5-3 6.5-7.5 6.5zM12 15.5C12 12 9.5 10 5 10c0 3.8 2.6 5.5 7 5.5z"/>',
+chat:'<path d="M4.5 5.5h15v10h-8l-4.5 3.5v-3.5H4.5z"/>',
+target:'<circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r=".8"/>',
+compass:'<circle cx="12" cy="12" r="8.5"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/>',
+check:'<circle cx="12" cy="12" r="8.5"/><path d="M8 12.3l2.7 2.7L16.2 9.5"/>',
+fork:'<path d="M12 21v-6M12 15L6 8M12 15l6-7M6 8V4.5M6 4.5L3.5 7M6 4.5L8.5 7M18 8V4.5M18 4.5L15.5 7M18 4.5L20.5 7"/>',
+grad:'<path d="M2.5 9.5L12 5l9.5 4.5L12 14z"/><path d="M6.5 11.5v4.5c3 2.4 8 2.4 11 0v-4.5M21.5 9.5v5"/>',
+spark:'<path d="M12 3v4M12 17v4M3 12h4M17 12h4M5.6 5.6l2.8 2.8M15.6 15.6l2.8 2.8M18.4 5.6l-2.8 2.8M8.4 15.6l-2.8 2.8"/>'};
+const ico=(n,c)=>`<span class="rico"${c?` style="--c:${c}"`:''}><svg viewBox="0 0 24 24" aria-hidden="true">${IC[n]}</svg></span>`;
+const itemsOf=a=>Array.isArray(a)?list(a):`<p>${a}</p>`;
+const ibox=(n,t,a,c)=>`<div class="box ib"${c?` style="--c:${c}"`:''}><h4>${ico(n,c)}${t}</h4>${itemsOf(a)}</div>`;
+const chips=(a,cls)=>`<div class="kw${cls?' '+cls:''}">${a.map(t=>`<span>${esc(t)}</span>`).join('')}</div>`;
+const ROSE=`<svg class="rose" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="92" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="100" cy="100" r="76" fill="none" stroke="currentColor" stroke-dasharray="2 6"/><circle cx="100" cy="100" r="40" fill="none" stroke="currentColor"/><path d="M100 14L110 90 186 100 110 110 100 186 90 110 14 100 90 90Z" fill="currentColor" fill-opacity=".14" stroke="currentColor"/><path d="M100 46l6 48-6 6-6-6z" fill="#f28a30" stroke="none"/></svg>`;
+function ring(v,max,c,inner){const R=40,L=2*Math.PI*R,f=Math.max(.03,v/max);return`<svg class="rsv" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="${R}" fill="none" stroke="currentColor" stroke-opacity=".09" stroke-width="11"/><circle cx="50" cy="50" r="${R}" fill="none" stroke="${c}" stroke-width="11" stroke-linecap="round" stroke-dasharray="${(L*f).toFixed(1)} ${L.toFixed(1)}" transform="rotate(-90 50 50)"/><text x="50" y="50" dy=".36em" text-anchor="middle" font-family="Readex Pro" font-weight="700" font-size="24" fill="${c}">${inner}</text></svg>`}
+const rtile=(k,name,v,max,c,sub)=>`<div class="rg" style="--c:${c}">${ring(v,max,c,k)}<div><b>${name}</b><span class="num">${v}<small>/${max}</small></span>${sub?`<small>${sub}</small>`:''}</div></div>`;
+function band(kind,kicker,title,insight,stats){return`<div class="sband ${kind}">${kind==='w'?'':WAVE}<span class="bpeb"></span><div class="bk">${kicker}</div><h2>${title}</h2>${insight?`<p class="bi">${insight}</p>`:''}<div class="bst">${stats.map(s=>`<div><small>${s[0]}</small><b>${s[1]}</b></div>`).join('')}</div></div>`}
+const dual=(t,a,b,va,vb,ga,gb)=>{const pa=Math.round(100*va/((va+vb)||1));return`<div class="dual"><div class="dt">${t}</div><div class="meter"><span style="width:${Math.min(82,Math.max(18,pa))}%;background:${ga}">${a} ${pa}٪</span><span style="flex:1;background:${gb}">${b} ${100-pa}٪</span></div></div>`};
+const coachBox=(t,body)=>`<div class="coach"><h3>${ico('compass')}${t}</h3>${body}</div>`;
+
+/* ===== أقسام التقرير ===== */
+function secH(r,coach){const top=r.rank[0],low=r.rank[3],pr=hPair(r),wb=whole(r);const L=r.s.A+r.s.B,Rt=r.s.C+r.s.D,U=r.s.A+r.s.D,Lo=r.s.B+r.s.C;
+const code=['A','B','C','D'].map(k=>hLevel(r.s[k]).n).join('-');const q=HQ[top],g=HQ[low];
+const side=L>Rt+4?'الأيسر (منطق وتنظيم)':Rt>L+4?'الأيمن (مشاعر وإبداع)':'متوازن';
+return`<section class="sec" id="s-H"><div class="wrap">${band('o','مقياس هيرمان · أنماط التفكير',wb?'تفكير متوازن يستخدم الأرباع الأربعة':'نمط تفكيرك: '+pr.n,wb?'درجاتك مرتفعة في الأرباع الأربعة، أي أنك تتنقل بسهولة بين التحليل والتنظيم والمشاعر والإبداع. هذه مرونة نادرة، وتحديك هو أن تعرف متى تستخدم كل نمط.':pr.t,
+[['النمط الأقوى',q.short],['منطقة النمو',g.short],['ميل الدماغ',side],['رمز الملف',`<span dir="ltr">${code}</span>`]])}
+<div class="g2"><div class="fig">${herrSvg(r)}</div><div class="stk"><div class="rings">${['D','A','C','B'].map(k=>rtile(k,HQ[k].name,r.s[k],14,HQ[k].color,hLevel(r.s[k]).t)).join('')}</div>
+${dual('نصفا الدماغ','الأيسر','الأيمن',L,Rt,'linear-gradient(270deg,#6f97ec,#3d6fe0)','linear-gradient(270deg,#f0a030,#e25a4e)')}
+${dual('مستوى التفكير','العلوي','السفلي',U,Lo,'linear-gradient(270deg,#5fb3a4,#2a9d8a)','var(--gG)')}
+<p class="note">رمز الملف يرتب الأرباع A-B-C-D: الرقم 1 تفضيل قوي، و2 متوسط، و3 منخفض.</p></div></div>
+<div class="feat" style="--c:${q.color}"><div class="fbadge"><b>${top}</b><small>الأقوى</small></div><div><div class="fk">نمطك الأقوى</div><h3>${q.name}</h3>${chips(q.kw)}<p>${q.desc}</p></div></div>
+<div class="g4">${ibox('star','نقاط قوتك',q.str,q.color)}${ibox('alert','انتبه إلى',q.blind,'#e0892b')}${ibox('book','كيف تتعلّم بأفضل شكل',q.learn,'#2a9d8a')}${ibox('brief','مجالات تناسب تفكيرك',q.fields,'#3d6fe0')}</div>
+<div class="gc"><div class="grow" style="--c:${g.color}"><div class="gh">${ico('sprout',g.color)}<div><div class="fk">منطقة النمو · ${r.s[low]}/14</div><h3>${g.name}</h3></div></div><p>هذا أقل الأنماط استخداماً لديك. ليس عيباً، لكنه المساحة التي سيضيف تطويرها لك الكثير. جرّب هذه التمارين:</p><ol class="steps">${g.grow.map(x=>`<li>${esc(x)}</li>`).join('')}</ol></div>${ibox('chat','كيف يتواصل معك الآخرون',q.comm,q.color)}</div>
+${coach?coachBox('للمدرب: قراءة هيرمان',`<p>النمط المسيطر <b>${q.short}</b> ${r.rank[1]?`يليه <b>${HQ[r.rank[1]].short}</b>`:''}، والأضعف <b>${g.short}</b>. ${L>Rt+6?'يميل بوضوح لنصف الدماغ الأيسر: ابدأ معه بالحقائق والخطة، ثم انتقل إلى المشاعر والطموحات.':Rt>L+6?'يميل بوضوح لنصف الدماغ الأيمن: ابدأ بالحلم والعلاقة، ثم ساعده في التحويل إلى خطوات.':'توازن جيد بين نصفي الدماغ: نوّع أسلوبك في الجلسة.'}</p><ol class="qs">${[...q.q,g.q[0]].map(x=>`<li>${x}</li>`).join('')}</ol>`):''}
+</div></section>`}
+
+function discMap(r){const col=c=>DQ[c].color;const x=200+((r.s.I+r.s.S)-(r.s.D+r.s.C))/22*150,y=200-((r.s.D+r.s.I)-(r.s.S+r.s.C))/22*150;
+const Q=[['D',20,20,100,95],['I',200,20,300,95],['C',20,200,100,320],['S',200,200,300,320]];
+let g=`<defs><clipPath id="dq"><rect x="20" y="20" width="360" height="360" rx="34"/></clipPath><radialGradient id="dme" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#fcd29e"/><stop offset=".55" stop-color="#f28a30"/><stop offset="1" stop-color="#c85d12"/></radialGradient></defs><g clip-path="url(#dq)">`;
+Q.forEach(([k,qx,qy])=>g+=`<rect x="${qx}" y="${qy}" width="180" height="180" fill="${col(k)}" opacity="${(.07+.26*r.s[k]/11).toFixed(2)}"/>`);g+='</g>';
+Q.forEach(([k,,,tx,ty])=>g+=`<text x="${tx}" y="${ty}" text-anchor="middle" font-family="Readex Pro" font-weight="700" font-size="54" fill="${col(k)}" opacity=".85">${k}</text><text x="${tx}" y="${ty+26}" text-anchor="middle" font-size="14" fill="currentColor" opacity=".75">${DQ[k].name.split(' ')[0]} · ${r.s[k]}/11</text>`);
+g+=`<line x1="20" y1="200" x2="380" y2="200" stroke="currentColor" stroke-opacity=".3"/><line x1="200" y1="20" x2="200" y2="380" stroke="currentColor" stroke-opacity=".3"/>`;
+[50,100,150].forEach(rr=>g+=`<circle cx="200" cy="200" r="${rr}" fill="none" stroke="currentColor" stroke-opacity=".12" stroke-dasharray="3 5"/>`);
+g+=`<line x1="200" y1="200" x2="${x.toFixed(1)}" y2="${y.toFixed(1)}" stroke="#f28a30" stroke-width="2.5" stroke-dasharray="5 5"/><circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="22" fill="#f28a30" opacity=".18"/><circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="12" fill="url(#dme)" stroke="#fff" stroke-width="3"/><text x="${x.toFixed(1)}" y="${(y-22).toFixed(1)}" text-anchor="middle" font-weight="700" font-size="15" fill="#c25e10">أنت</text>`;
+g+=`<text x="200" y="12" text-anchor="middle" font-size="13" fill="currentColor" opacity=".6">سريع ومبادر</text><text x="200" y="398" text-anchor="middle" font-size="13" fill="currentColor" opacity=".6">متأنٍ وهادئ</text><text x="10" y="200" transform="rotate(-90 10 200)" text-anchor="middle" font-size="13" fill="currentColor" opacity=".6">يركز على المهام</text><text x="392" y="200" transform="rotate(90 392 200)" text-anchor="middle" font-size="13" fill="currentColor" opacity=".6">يركز على الناس</text>`;
+return`<svg viewBox="-6 -6 412 412" role="img" aria-label="خريطة الأسلوب السلوكي">${g}</svg>`}
+function secD(r,coach){const bl=discBlend(r),p=DQ[bl.a],lo=r.rank[3];const ppl=r.s.I+r.s.S,tsk=r.s.D+r.s.C,fast=r.s.D+r.s.I,slow=r.s.S+r.s.C;
+const ori=ppl>tsk+2?'الناس والعلاقات':tsk>ppl+2?'المهام والنتائج':'متوازن';const pace=fast>slow+2?'سريع ومبادر':slow>fast+2?'متأنٍ ومتروٍّ':'متوازن';
+return`<section class="sec" id="s-D"><div class="wrap">${band('g','مقياس ديسك · الأسلوب السلوكي','أسلوبك: '+p.name+(bl.b?' مع لمسة '+DQ[bl.b].name.split(' ')[0]:''),bl.text||'الكلمات التي تصفك: '+p.kw.join('، ')+'.',
+[['النمط الأساسي',`${p.name.split(' ')[0]} <span dir="ltr">${bl.a}</span>`],['النمط الثانوي',bl.b?`${DQ[bl.b].name.split(' ')[0]} <span dir="ltr">${bl.b}</span>`:'—'],['يركز على',ori],['إيقاعه',pace]])}
+<div class="g2"><div class="fig">${discMap(r)}</div><div class="stk"><div class="rings">${['I','D','S','C'].map(c=>rtile(c,DQ[c].name,r.s[c],11,DQ[c].color,c===bl.a?'النمط الأساسي':c===bl.b?'النمط الثانوي':c===lo?'الأقل حضوراً':'')).join('')}</div>
+<div class="big"><p>${p.desc}</p></div></div></div>
+<div class="g3 six">${ibox('star','نقاط قوتك',p.str,p.color)}${ibox('bolt','ما يحفّزك',p.need,'#f0a030')}${ibox('shield','ما يقلقك',p.fear,'#8a6ad6')}${ibox('wave','تحت الضغط',p.stress,'#e25a4e')}${ibox('home','بيئتك المثالية',p.env,'#2a9d8a')}${ibox('sprout','فرص التطوير',p.dev,'#1f8a66')}</div>
+${coach?coachBox('للمدرب: كيف تتعامل معه في الجلسة',`<p>${p.coach}</p>${bl.b?`<p>${DQ[bl.b].coach}</p>`:''}<p class="note">الأدنى: <b>${lo}</b> (${r.s[lo]}/11) — ${DQ[lo].name}. قد يحتاج إلى استعارة سلوكيات هذا النمط في المواقف التي تتطلبها.</p>`):''}
+</div></section>`}
+
+function secR(r,coach){const c3=r.rank.slice(0,3),code=c3.join('');const pk=[c3[0],c3[1]].sort((a,b)=>HEX.indexOf(a)-HEX.indexOf(b)).join('');const cons=hexDist(c3[0],c3[1]);const diff=r.p[r.rank[0]]-r.p[r.rank[5]];
+const consT=cons===1?['عالٍ',3,'نمطاك الأعلى متجاوران في السداسي؛ ميولك منسجمة ويسهل إيجاد مهن تجمعهما.']:cons===2?['متوسط',2,'نمطاك الأعلى متباعدان قليلاً؛ ستحتاج إلى مهن تجمع بين عالمين مختلفين.']:['منخفض',1,'نمطاك الأعلى متقابلان في السداسي؛ لديك ميول متنوعة جداً، وقد تجد نفسك في مهنة أساسية مع هواية أو عمل جانبي من النمط الآخر.'];
+const diffT=diff>=45?['واضح',3,'ميولك متمايزة بوضوح؛ لديك اتجاه مهني محدد.']:diff>=25?['متوسط',2,'لديك اتجاه واضح نسبياً مع اهتمامات أخرى قريبة.']:['متقارب',1,'ميولك متقاربة؛ قد يعني ذلك تعدد الاهتمامات أو أنك ما زلت تستكشف. التجارب العملية ستساعدك على الحسم.'];
+const lv=n=>`<span class="lv">${[1,2,3].map(i=>`<i class="${i<=n?'on':''}"></i>`).join('')}</span>`;
+return`<section class="sec" id="s-R"><div class="wrap">${band('w','مقياس هولاند · الميول المهنية',`رمزك المهني <span class="code3" dir="ltr">${c3.map(c=>`<i style="background:${RQ[c].color}">${c}</i>`).join('')}</span>`,c3.map(c=>RQ[c].name).join(' · '),
+[['الميل الأعلى',`${RQ[c3[0]].name} ${r.p[c3[0]]}٪`],['اتساق الميول',consT[0]],['وضوح الميول',diffT[0]]])}
+<div class="g2"><div class="fig">${hexSvg(r)}</div><div class="rows">${r.rank.map(c=>rowBar(`<i class="sw" style="background:${RQ[c].color}"></i> ${c} — ${RQ[c].name}`,r.s[c],r.mx[c],RQ[c].color,`أنشطة وقدرات ${r.sa[c]} · مهن ${r.sj[c]}/14`)).join('')}</div></div>
+<div class="pod">${c3.map((c,i)=>{const q=RQ[c];return`<div class="pc" style="--c:${q.color}"><div class="ph"><span class="rk">${i+1}</span><div><small>${['الميل الأول','الميل الثاني','الميل الثالث'][i]} · ${r.p[c]}٪</small><h4>${q.name} <span dir="ltr">${c}</span></h4></div></div><p>${q.desc}</p>${chips(q.traits,'sm')}<p class="lvl">${ico('home',q.color)} ${q.env}</p><div class="pl">${ico('grad',q.color)}<b>تخصصات مقترحة</b></div>${chips(q.majors,'tint')}<div class="pl">${ico('brief',q.color)}<b>مهن مقترحة</b></div>${chips(q.careers,'tint')}</div>`}).join('')}</div>
+<div class="box ib combo" style="--c:${RQ[c3[0]].color}"><h4>${ico('fork',RQ[c3[0]].color)}مهن تجمع بين ${RQ[c3[0]].name} و${RQ[c3[1]].name}</h4>${chips(RPAIR[pk]||[],'tint')}</div>
+<div class="split"><div class="box ind"><div class="ih"><h4>اتساق الميول</h4>${lv(consT[1])}<b>${consT[0]}</b></div><p>${consT[2]}</p></div><div class="box ind"><div class="ih"><h4>وضوح الميول</h4>${lv(diffT[1])}<b>${diffT[0]}</b></div><p>${diffT[2]} (الفرق بين الأعلى والأدنى ${diff} نقطة)</p></div></div>
+<p class="note" style="margin-top:12px">أقل الأنماط جذباً لك حالياً: ${RQ[r.rank[5]].name} (${r.p[r.rank[5]]}٪). المهن البعيدة عن هذا النمط قد تكون أريح لك.</p>
+${coach?coachBox('للمدرب: قراءة هولاند',`<p>${diff<25?'ملف غير متمايز: لا تدفعه للحسم الآن؛ اقترح تجارب استكشافية (تطوع، تدريب صيفي، مقابلة ممارسين).':'ملف متمايز: ركّز الجلسة على الخيارات الجامعية والمهنية العملية ضمن الرمز '+code+'.'} ${cons===3?'الاتساق منخفض: ناقش إمكانية الجمع بين المسارين (مهنة + مشروع جانبي).':''}</p><ol class="qs"><li>أي المهن في قائمتك شعرت بحماس عند قراءتها؟ ولماذا؟</li><li>هل اختيارك لتخصصك نابع منك أم من توقعات الأسرة والمجتمع؟</li><li>ما الذي تعرفه فعلاً عن الحياة اليومية في مهنة ${esc(RQ[c3[0]].careers[0])}؟ ومن تعرف يعمل فيها؟</li><li>ما تجربة صغيرة تستطيع خوضها خلال شهر لتختبر ميلك نحو ${RQ[c3[0]].name}؟</li></ol>`):''}
+</div></section>`}
+function analyze(res){const o={};ORDER.forEach(k=>{if(res.ans[k])o[k]=score(k,res.ans[k])});return o}
+function synth(res,A,coach){const n=esc(res.name.split(' ')[0]);const parts=[],align=[],str=[],tri=[];
+if(A.H){const h=A.H;parts.push(`يفكر بطريقة <b>${HQ[h.rank[0]].short}</b>${!whole(h)?` مدعومة بالجانب <b>${HQ[h.rank[1]].short}</b>`:' متوازنة'}`);str.push(...HQ[h.rank[0]].str.slice(0,2));tri.push(['كيف يفكر',HQ[h.rank[0]].name,HQ[h.rank[0]].color,'spark'])}
+if(A.D){const b=discBlend(A.D);parts.push(`ويتصرف بأسلوب <b>${DQ[b.a].name}</b>`);str.push(...DQ[b.a].str.slice(0,2));tri.push(['كيف يتصرف',DQ[b.a].name,DQ[b.a].color,'bolt'])}
+if(A.R){const c3=A.R.rank.slice(0,3);parts.push(`ويميل مهنياً إلى المجال <b>${RQ[c3[0]].name}</b> ثم <b>${RQ[c3[1]].name}</b>`);str.push('ميول '+RQ[c3[0]].traits.slice(0,2).join(' و'));tri.push(['إلى أين يتجه',RQ[c3[0]].name+' · '+c3.join(''),RQ[c3[0]].color,'compass'])}
+if(A.H&&A.R){const t=A.H.rank[0],c3=A.R.rank.slice(0,3);const ok=[...ALIGN[t]].some(x=>c3.includes(x));align.push({ok,t:ok?`نمط التفكير ${HQ[t].short} منسجم مع الميول المهنية (${c3.join('')})؛ هذا يعطي ثقة أكبر في الاتجاه المهني.`:`هناك مسافة بين نمط التفكير ${HQ[t].short} والميول المهنية (${c3.join('')}). يستحق ذلك النقاش: هل الميول نابعة منه أم من توقعات المحيط؟ أم أنه يبحث عن مهنة تجمع الاثنين؟`})}
+if(A.D&&A.R){const d=discBlend(A.D).a,c3=A.R.rank.slice(0,3);const ok=[...DALIGN[d]].some(x=>c3.includes(x));align.push({ok,t:ok?`أسلوبه السلوكي (${d}) يناسب بيئات العمل التي يميل إليها.`:`أسلوبه السلوكي (${d}) قد لا يجد راحته الكاملة في بيئات ${RQ[c3[0]].name}؛ ابحث معه عن أدوار داخل هذا المجال تناسب أسلوبه.`})}
+if(A.H&&A.D){const t=A.H.rank[0],d=discBlend(A.D).a;const m={AD:1,AC:1,BC:1,BS:1,CI:1,CS:1,DI:1,DD:1};const ok=!!m[t+d];align.push({ok,t:ok?'طريقة تفكيره وأسلوب تصرفه متسقان، فما يفكر به يظهر في سلوكه.':`يفكر بنمط ${HQ[t].short} لكنه يتصرف بأسلوب ${DQ[d].name}؛ قد يكون هذا تكيفاً مع البيئة المحيطة أو مهارة مكتسبة، فاسأله عن ذلك.`})}
+const dirs=A.R?[...(RPAIR[[A.R.rank[0],A.R.rank[1]].sort((a,b)=>HEX.indexOf(a)-HEX.indexOf(b)).join('')]||[]),...RQ[A.R.rank[0]].majors.slice(0,3)]:A.H?HQ[A.H.rank[0]].fields:[];
+let plan='';if(coach){const qs=[];if(A.H)qs.push(HQ[A.H.rank[0]].q[0]);if(A.R)qs.push('أي المهن في قائمتك شعرت بحماس عند قراءتها؟ ولماذا؟');if(A.D)qs.push(DQ[discBlend(A.D).a].dev[0]?`متى احتجت إلى «${DQ[discBlend(A.D).a].dev[0]}»؟ وكيف تصرفت وقتها؟`:'');if(A.H)qs.push(HQ[A.H.rank[3]].q[0]);
+const blind=[...(A.H?HQ[A.H.rank[0]].blind.slice(0,2):[]),...(A.D?[DQ[discBlend(A.D).a].stress]:[])];const act=A.H?HQ[A.H.rank[3]].grow[0]:A.D?DQ[discBlend(A.D).a].dev[0]:'تجربة استكشافية واحدة خلال أسبوعين';
+const st=[['5','الافتتاح وبناء الألفة',A.D?DQ[discBlend(A.D).a].coach:'رحّب به واسأله عن توقعاته من الجلسة.'],
+['10','قراءة النتائج من نقاط القوة',`اسأله أولاً: «ما الذي فاجأك في التقرير؟ وما الذي تشعر أنه يصفك بدقة؟» ثم أكّد: ${str.slice(0,3).map(esc).join('، ')}.`],
+['20','الاستكشاف بالأسئلة',`<ol class="qs">${qs.filter(Boolean).map(x=>`<li>${x}</li>`).join('')}</ol>`],
+['10','التحديات والنقاط العمياء',`ناقش بلطف: ${blind.map(x=>esc(x.replace(/\.$/,''))).join('؛ ')}.`],
+['10','الالتزام بخطوة',`اتفقا على إجراء واحد قابل للقياس، مثل: «${esc(act)}» وحدد موعد المتابعة.`],
+['5','الختام','اسأله: «ما أهم شيء ستأخذه معك من هذه الجلسة؟»']];
+plan=`<div class="coach"><div class="ch">${ico('target')}<h3>خطة جلسة الكوتشنج المقترحة</h3><span class="pill">60 دقيقة</span></div><div class="tl">${st.map(s=>`<div><span class="t"><b>${s[0]}</b><small>دقيقة</small></span><div class="c"><h4>${s[1]}</h4><div>${s[2]}</div></div></div>`).join('')}</div></div>`}
+return`<section class="sec" id="s-X"><div class="wrap"><div class="kicker">الصورة المتكاملة</div><h2>${coach?n+' في سطور':'أنت في سطور'}</h2>
+<div class="portrait"><span class="qm">”</span><p>${coach?n:'أنت شخص'} ${parts.join('، ')}.</p>${tri.length?`<div class="tri">${tri.map(t=>`<div style="--c:${t[2]}">${ico(t[3],t[2])}<div><small>${t[0]}</small><b>${t[1]}</b></div></div>`).join('')}</div>`:''}</div>
+<div class="g3">${ibox('star','أبرز نقاط القوة',str,'#f28a30')}${align.length?`<div class="box ib" style="--c:#0f5c4a"><h4>${ico('target','#0f5c4a')}الانسجام بين المقاييس</h4><ul class="al">${align.map(a=>`<li class="${a.ok?'ok':'no'}">${ico(a.ok?'check':'fork',a.ok?'#1f8a66':'#e0892b')}<span>${a.t}</span></li>`).join('')}</ul></div>`:''}${dirs.length?`<div class="box ib" style="--c:#3d6fe0"><h4>${ico('compass','#3d6fe0')}اتجاهات تستحق الاستكشاف</h4>${chips(dirs,'tint')}</div>`:''}</div>${plan}</div></section>`}
+function rawSec(res,pdf){return`<section class="sec"><div class="wrap"><h3>الإجابات التفصيلية</h3>${ORDER.filter(k=>res.ans[k]).map(k=>`<details class="raw" ${pdf?'open':''}><summary>${TESTS[k].title} — العبارات التي أجاب عنها بـ«نعم» (${res.ans[k].filter(Boolean).length})</summary><table>${TESTS[k].items.map((it,i)=>res.ans[k][i]?`<tr><td dir="ltr">${it[0]}</td><td>${esc(it[1])}</td></tr>`:'').join('')}</table></details>`).join('')}</div></section>`}
+function miniViz(k,r){if(k==='H')return`<span class="mv mh">${['A','D','B','C'].map(c=>`<i style="background:${HQ[c].color};opacity:${(.25+.75*r.s[c]/14).toFixed(2)}">${c}</i>`).join('')}</span>`;
+if(k==='D')return`<span class="mv md">${['D','I','S','C'].map(c=>`<i style="height:${Math.round(14+86*r.s[c]/11)}%;background:${DQ[c].color}"><em>${c}</em></i>`).join('')}</span>`;
+return`<span class="mv mr" dir="ltr">${r.rank.slice(0,3).map(c=>`<i style="background:${RQ[c].color}">${c}</i>`).join('')}</span>`}
+function report(res,coach,pdf){const A=analyze(res);const ks=ORDER.filter(k=>A[k]);const multi=ks.length>1;
+const tl=[];if(A.H)tl.push(['H','نمط التفكير',whole(A.H)?'متوازن':hPair(A.H).n]);if(A.D){const b=discBlend(A.D);tl.push(['D','الأسلوب السلوكي',DQ[b.a].name+' ('+(b.b?b.key:b.a)+')'])}if(A.R)tl.push(['R','الرمز المهني',A.R.rank.slice(0,3).join('')+' — '+RQ[A.R.rank[0]].name]);
+const nav=[...(multi||coach?[['s-X','الخلاصة']]:[]),...ks.map(k=>['s-'+k,TESTS[k].title])];
+return`<div class="rhead"><div class="wrap"><div class="rcard"><span class="pebble"></span>${WAVE}${ROSE}<div class="who"><span class="tag">${coach?'تقرير المدرب':'تقريرك الشخصي'}</span>${dayStr(res.day)}${res.age?' · العمر '+res.age:''}${STAGES[res.stage]?' · '+STAGES[res.stage]:''}</div><h1>${esc(res.name)}</h1><p class="sub">${ks.length===3?'خريطة اتجاهك من ثلاث زوايا: كيف تفكر، وكيف تتصرف، وإلى أين تميل.':'قراءة '+ks.map(k=>TESTS[k].title).join(' و')+' بتفاصيلها.'}</p><div class="sum">${tl.map(c=>`<div>${miniViz(c[0],A[c[0]])}<span><small>${c[1]}</small><b>${esc(c[2])}</b></span></div>`).join('')}</div>${pdf?'':`<div class="rtools"><button class="btn lite" data-act="pdf"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 21h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>تحميل التقرير PDF</button></div>`}</div></div></div>
+${pdf?'':`<div class="wrap"><div class="jump">${nav.map(n=>`<button data-go="${n[0]}">${n[1]}</button>`).join('')}</div></div>`}
+${!coach&&!pdf?'<div class="wrap" style="margin-top:24px" id="sendBox"></div>':''}
+${multi||coach?synth(res,A,coach):''}${A.H?secH(A.H,coach):''}${A.D?secD(A.D,coach):''}${A.R?secR(A.R,coach):''}${coach?rawSec(res,pdf):''}`}
+
+/* ===== واجهة الشاب ===== */
+function renderNav(){$('#nav').innerHTML=(isOwner||CONFIG.endpoint)?`<button class="navb" data-act="coach">لوحة المدرب</button>`:''}
+const WAVE=`<svg class="wave" viewBox="0 0 600 260" preserveAspectRatio="none" aria-hidden="true"><path d="M0 170 C150 80 300 250 600 110 L600 260 L0 260Z" fill="rgba(255,255,255,.07)"/><path d="M0 205 C170 130 330 260 600 160 L600 260 L0 260Z" fill="rgba(255,255,255,.06)"/><path d="M0 188 C160 108 320 262 600 132" fill="none" stroke="rgba(170,255,220,.55)" stroke-width="2"/><path d="M0 198 C160 118 330 262 600 144" fill="none" stroke="rgba(255,255,255,.25)" stroke-width="1"/></svg>`;
+const WAVEO=`<svg class="wave" viewBox="0 0 600 260" preserveAspectRatio="none" aria-hidden="true"><path d="M0 150 C180 60 320 240 600 100 L600 260 L0 260Z" fill="rgba(255,255,255,.14)"/><path d="M0 172 C170 92 330 250 600 126" fill="none" stroke="rgba(255,255,255,.55)" stroke-width="2"/></svg>`;
+const COMPASS=`<svg class="cmp" viewBox="0 0 400 470" aria-hidden="true"><defs>
+<linearGradient id="cu" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f0b27a"/><stop offset=".45" stop-color="#b8632a"/><stop offset="1" stop-color="#6e3412"/></linearGradient>
+<radialGradient id="case" cx="38%" cy="30%" r="80%"><stop offset="0" stop-color="#fbfcfc"/><stop offset=".45" stop-color="#c3c8cc"/><stop offset=".8" stop-color="#7d848a"/><stop offset="1" stop-color="#5a6066"/></radialGradient>
+<linearGradient id="side" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6b7177"/><stop offset="1" stop-color="#2f3438"/></linearGradient>
+<linearGradient id="bez" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#eef0f2"/><stop offset=".5" stop-color="#9aa0a6"/><stop offset="1" stop-color="#e3e6e8"/></linearGradient>
+<radialGradient id="dial" cx="45%" cy="38%" r="75%"><stop offset="0" stop-color="#21775f"/><stop offset=".7" stop-color="#0f4d3f"/><stop offset="1" stop-color="#0a3a2f"/></radialGradient>
+<linearGradient id="sl" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#cfd5d9"/></linearGradient>
+<linearGradient id="sd" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#9aa3a9"/><stop offset="1" stop-color="#6b747a"/></linearGradient>
+<linearGradient id="nd" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffb36b"/><stop offset=".5" stop-color="#f28a30"/><stop offset="1" stop-color="#c85d12"/></linearGradient>
+<filter id="cs"><feGaussianBlur stdDeviation="10"/></filter></defs>
+<ellipse cx="200" cy="452" rx="150" ry="14" fill="#4a3a28" opacity=".35" filter="url(#cs)"/>
+<circle cx="200" cy="52" r="34" fill="none" stroke="#6e3412" stroke-width="16" opacity=".5" transform="translate(3 4)"/>
+<circle cx="200" cy="52" r="34" fill="none" stroke="url(#cu)" stroke-width="15"/>
+<path d="M176 38 A34 34 0 0 1 214 22" fill="none" stroke="#ffe0c2" stroke-width="3" stroke-linecap="round" opacity=".8"/>
+<rect x="182" y="82" width="36" height="30" rx="8" fill="url(#bez)"/><rect x="186" y="96" width="28" height="4" fill="#6b7177" opacity=".5"/>
+<circle cx="200" cy="282" r="176" fill="url(#side)"/>
+<circle cx="200" cy="270" r="176" fill="url(#case)"/>
+<circle cx="200" cy="270" r="158" fill="url(#bez)"/>
+<circle cx="200" cy="270" r="146" fill="url(#dial)"/>
+<circle cx="200" cy="270" r="146" fill="none" stroke="#062a22" stroke-width="4" opacity=".5"/>
+${Array.from({length:72},(_,i)=>{const a=i*5*Math.PI/180,l=i%18===0?0:i%2?7:13;return l?`<line x1="${200+Math.sin(a)*136}" y1="${270-Math.cos(a)*136}" x2="${200+Math.sin(a)*(136-l)}" y2="${270-Math.cos(a)*(136-l)}" stroke="#e6f2ee" stroke-width="${i%2?1.5:2.5}" stroke-linecap="round" opacity=".75"/>`:''}).join('')}
+${[['ش',0],['ق',90],['ج',180],['غ',270]].map(([t,d])=>{const a=d*Math.PI/180;return`<text x="${200+Math.sin(a)*114}" y="${270-Math.cos(a)*114+11}" text-anchor="middle" font-family="Zain,Readex Pro" font-weight="800" font-size="34" fill="#f3faf7" style="font-feature-settings:'calt' 0">${t}</text>`}).join('')}
+<g opacity=".9">${[0,90,180,270].map(d=>`<g transform="rotate(${d} 200 270)"><path d="M200 270 L200 176 L211 258Z" fill="url(#sl)"/><path d="M200 270 L200 176 L189 258Z" fill="url(#sd)"/></g>`).join('')}${[45,135,225,315].map(d=>`<g transform="rotate(${d} 200 270)"><path d="M200 270 L200 214 L207 262Z" fill="url(#sl)" opacity=".8"/><path d="M200 270 L200 214 L193 262Z" fill="url(#sd)" opacity=".8"/></g>`).join('')}</g>
+<g class="ndl"><g class="ndw"><path d="M200 152 L214 270 L186 270Z" fill="url(#nd)"/><path d="M200 152 L200 270 L214 270Z" fill="#a84a0c" opacity=".35"/><path d="M200 388 L214 270 L186 270Z" fill="#f4f6f7"/><path d="M200 388 L200 270 L214 270Z" fill="#aeb5ba" opacity=".6"/></g></g>
+<circle cx="200" cy="270" r="17" fill="url(#bez)"/><circle cx="200" cy="270" r="9" fill="url(#case)"/>
+<path d="M90 190 A140 140 0 0 1 250 132" fill="none" stroke="#fff" stroke-width="16" stroke-linecap="round" opacity=".12"/>
+<path d="M78 222 A150 150 0 0 1 104 172" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity=".35"/></svg>`;
+const SCENE=`<div class="scene" id="scene" aria-hidden="true"><svg class="deco" viewBox="0 0 1000 920"><defs>
+<radialGradient id="pb" cx="38%" cy="32%" r="70%"><stop offset="0" stop-color="#f7f5f1"/><stop offset=".6" stop-color="#cfc9c0"/><stop offset="1" stop-color="#9f988e"/></radialGradient>
+<radialGradient id="sun" cx="40%" cy="40%"><stop offset="0" stop-color="#fffaf3"/><stop offset="1" stop-color="#f3e6d6"/></radialGradient>
+<radialGradient id="ob" cx="35%" cy="30%"><stop offset="0" stop-color="#ffd3a0"/><stop offset=".6" stop-color="#f28a30"/><stop offset="1" stop-color="#c85d12"/></radialGradient>
+<linearGradient id="pod" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e2ddd4"/></linearGradient>
+<linearGradient id="lf" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3fae7f"/><stop offset="1" stop-color="#0f5c4a"/></linearGradient>
+<filter id="nz"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="4"/><feColorMatrix values="0 0 0 0 .35  0 0 0 0 .33  0 0 0 0 .3  0 0 0 .55 0"/><feComposite in2="SourceGraphic" operator="in"/></filter>
+<filter id="bl"><feGaussianBlur stdDeviation="14"/></filter></defs>
+<circle cx="870" cy="560" r="130" fill="url(#sun)" opacity=".9"/>
+<ellipse cx="500" cy="880" rx="470" ry="40" fill="#5a4a38" opacity=".18" filter="url(#bl)"/>
+<ellipse cx="500" cy="846" rx="480" ry="60" fill="url(#pod)"/><ellipse cx="500" cy="832" rx="452" ry="44" fill="#fbfaf7"/>
+<g><circle cx="88" cy="770" r="78" fill="url(#pb)"/><circle cx="88" cy="770" r="78" filter="url(#nz)" opacity=".6"/></g>
+<g><circle cx="930" cy="740" r="84" fill="url(#pb)"/><circle cx="930" cy="740" r="84" filter="url(#nz)" opacity=".6"/></g>
+<g><ellipse cx="780" cy="846" rx="58" ry="30" fill="url(#pb)"/><ellipse cx="780" cy="846" rx="58" ry="30" filter="url(#nz)" opacity=".6"/></g>
+<circle cx="230" cy="840" r="26" fill="url(#ob)"/><circle cx="680" cy="850" r="15" fill="url(#ob)"/>
+<path d="M975 560 C1020 610 1015 690 965 720 C925 670 930 600 975 560Z" fill="url(#lf)"/><path d="M974 572 C972 630 970 680 965 715" stroke="#bfe8d4" stroke-width="3" fill="none" opacity=".6"/>
+<path d="M610 880 C640 830 710 825 740 855 C700 895 645 900 610 880Z" fill="url(#lf)"/>
+<path d="M28 600 C68 630 78 690 48 730 C8 700 3 640 28 600Z" fill="url(#lf)" opacity=".9"/></svg>
+<div class="fc fc-o" data-dir="0">${WAVEO}<small>التفكير</small><b>هيرمان</b><svg viewBox="0 0 60 60" style="width:7cqw;height:7cqw;margin-top:.5cqw"><rect x="2" y="2" width="26" height="26" rx="8" fill="#fff" opacity=".95"/><rect x="32" y="2" width="26" height="26" rx="8" fill="#fff" opacity=".55"/><rect x="2" y="32" width="26" height="26" rx="8" fill="#fff" opacity=".4"/><rect x="32" y="32" width="26" height="26" rx="8" fill="#fff" opacity=".75"/></svg><span class="pw">كيف تفكّر</span></div>
+<div class="fc fc-w" data-dir="1"><small>الميول المهنية</small><b>هولاند</b><svg viewBox="-50 -50 100 100" style="width:8cqw;height:8cqw;align-self:center;margin-top:auto">${[...'RIASEC'].map((c,i)=>{const a=(-90+i*60)*Math.PI/180;return`<line x1="0" y1="0" x2="${Math.cos(a)*44}" y2="${Math.sin(a)*44}" stroke="#ccc" stroke-width="1"/><circle cx="${Math.cos(a)*40}" cy="${Math.sin(a)*40}" r="7" fill="${['#c97a45','#3d6fe0','#8a6ad6','#e0698f','#f28a30','#2a9d8a'][i]}"/>`}).join('')}</svg></div>
+<div class="fc fc-g" data-dir="2">${WAVE}<small>السلوك</small><b>ديسك</b><span class="pw" style="color:#0f5c4a">كيف تتصرّف</span></div>
+<div class="cwrap">${COMPASS}</div>
+<div class="cap"><i></i><span id="capt">إلى أين تتجه؟</span></div></div>`;
+const CAPS=['هيرمان يحدد كيف تفكّر','هولاند يحدد إلى أين تتجه','ديسك يحدد كيف تتصرّف'];
+let cmpT=null;
+function compassLoop(){clearInterval(cmpT);const sc=$('#scene');if(!sc)return;const nd=sc.querySelector('.ndl'),cw=sc.querySelector('.cmp'),cards=[...sc.querySelectorAll('.fc[data-dir]')];let i=0,cur=0;
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const step=()=>{if(!document.body.contains(sc)){clearInterval(cmpT);return}const c=cards[i],r=c.getBoundingClientRect(),b=cw.getBoundingClientRect();
+const cx=b.left+b.width*200/400,cy=b.top+b.height*270/470,dx=r.left+r.width/2-cx,dy=r.top+r.height/2-cy;let ang=Math.atan2(dx,-dy)*180/Math.PI;
+while(ang-cur>180)ang-=360;while(ang-cur<-180)ang+=360;cur=ang;nd.style.transform=`rotate(${ang}deg)`;cards.forEach(x=>x.classList.toggle('on',x===c));$('#capt').textContent=CAPS[i];i=(i+1)%cards.length};
+setTimeout(step,reduce?0:900);if(!reduce)cmpT=setInterval(step,2800)}
+const ICO={pen:'<svg width="24" height="24" viewBox="0 0 24 24"><path d="M4 20h4L19 9l-4-4L4 16zM14 6l4 4" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/></svg>',doc:'<svg width="24" height="24" viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6zM9 12h6M9 16h6" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/></svg>',chat:'<svg width="24" height="24" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/></svg>'};
+const TSTYLE={H:'o',D:'g',R:'w'};
+function home(){const last=LS.get('bsl-last');const prog=S&&!S.done;
+app.innerHTML=`<section class="hero"><div class="wrap"><div><span class="eyebrow"><i></i>ثلاثة مقاييس · تقرير مفصّل · جلسة كوتشنج</span><h1>اعرف كيف تفكّر، وكيف تتصرف، وإلى أين تتجه</h1><p class="lead">اكتشف نمط تفكيرك وأسلوبك السلوكي وميولك المهنية. أجب بصدق بـ«نعم» أو «لا»، واحصل على تقرير جميل ومفصّل تناقشه مع مدربك.</p><div class="cta"><button class="btn or" data-act="tostart">ابدأ الآن</button><button class="btn ghost" data-act="tohow">كيف تعمل؟</button></div></div>${SCENE}</div></section>
+<div class="wrap"><div class="sect-h"><div><h2>اختر مقاييسك</h2><p class="meta" style="margin:4px 0 0">يمكنك اختيار مقياس واحد أو أكثر. الثلاثة معاً تعطيك الصورة الكاملة.</p></div></div>
+<div class="tests">${ORDER.map(k=>{const t=TESTS[k],st=TSTYLE[k];return`<button class="tcard ${st}" data-pick="${k}" aria-pressed="${pick.has(k)}">${st==='g'?WAVE:st==='o'?WAVEO:''}<div class="row"><h3>${t.title.replace('مقياس ','')}</h3><span class="tick"><svg width="16" height="16" viewBox="0 0 16 16"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg></span></div><div class="dots">${t.colors.map(c=>`<i style="background:${c}"></i>`).join('')}</div><b>${t.sub}</b><span>${t.about}</span><span class="meta">${t.items.length} عبارة · نحو ${t.mins} دقائق</span></button>`}).join('')}</div>
+${prog?`<div class="resume glass"><div><b>لديك اختبار لم يكتمل باسم ${esc(S.name)}</b><div class="meta">تقدّمك محفوظ على هذا الجهاز.</div></div><div class="acts"><button class="btn" data-act="resume">متابعة من حيث توقفت</button><button class="btn ghost" data-act="discard">البدء من جديد</button></div></div>`:''}
+${last?`<div class="resume glass"><div><b>آخر تقرير على هذا الجهاز: ${esc(last.name)}</b><div class="meta">${dayStr(last.day)}</div></div><button class="btn ghost" data-act="last">عرض التقرير</button></div>`:''}
+<form class="card form" id="f" novalidate><div class="full"><label for="nm">الاسم الكامل</label><input class="in" id="nm" required maxlength="40" autocomplete="name" placeholder="اكتب اسمك"></div>
+<div><label for="ag">العمر</label><input class="in" id="ag" type="number" inputmode="numeric" min="10" max="60" placeholder="مثلاً 18"></div>
+<div><label for="stg">المرحلة</label><select class="in" id="stg">${STAGES.map((s,i)=>`<option value="${i}" ${i==1?'selected':''}>${s}</option>`).join('')}</select></div>
+<div class="full"><button class="btn or" id="go" type="submit">ابدأ المقاييس المختارة</button></div></form><div class="err" id="ferr"></div>
+<section class="band" id="how"><h2>كيف تعمل المنصة؟</h2><div class="how" style="margin-top:18px"><div class="glass"><span class="ic" style="background:var(--gO)">${ICO.pen}</span><b>أجب بصدق</b>لا توجد إجابة صحيحة أو خاطئة. اختر ما يصفك فعلاً، لا ما تتمنى أن تكون عليه. أول إجابة تخطر لك غالباً هي الأدق.</div><div class="glass"><span class="ic" style="background:var(--gG)">${ICO.doc}</span><b>اقرأ تقريرك</b>تقرير مفصّل برسوم بيانية يشرح نقاط قوتك ومجالات نموك والتخصصات والمهن الأقرب لك، ويمكنك تحميله PDF.</div><div class="glass"><span class="ic" style="background:linear-gradient(150deg,#6f97ec,#3d6fe0)">${ICO.chat}</span><b>أرسله لمدربك</b>بضغطة زر تصل نتيجتك لمدربك ليجهّز لك جلسة كوتشنج مبنية على نتائجك.</div></div></section></div>`;compassLoop()}
+
+function startNew(){const nm=$('#nm').value.trim(),ag=parseInt($('#ag').value)||0;const err=$('#ferr');
+if(nm.length<2){err.textContent='اكتب اسمك أولاً';$('#nm').focus();return}if(!pick.size){err.textContent='اختر مقياساً واحداً على الأقل';return}
+const tests=ORDER.filter(k=>pick.has(k));S={name:nm,age:Math.min(99,Math.max(0,ag)),stage:+$('#stg').value,tests,ans:Object.fromEntries(tests.map(k=>[k,Array(TESTS[k].items.length).fill(null)])),ti:0,qi:0,intro:true,done:false};save();quiz()}
+function save(){LS.set('bsl-progress-v1',S)}
+function quiz(){const k=S.tests[S.ti],t=TESTS[k],n=t.items.length;window.scrollTo(0,0);
+const totalQ=S.tests.reduce((a,x)=>a+TESTS[x].items.length,0),doneQ=S.tests.reduce((a,x)=>a+S.ans[x].filter(v=>v!==null).length,0);
+const head=`<div class="qhead"><span class="chip"><i class="sw" style="background:${t.colors[0]}"></i>${t.title} · ${t.sub}</span><span class="meta">المقياس ${S.ti+1} من ${S.tests.length}</span></div><div class="bar"><i style="width:${100*doneQ/totalQ}%"></i></div><div class="meta">أنجزت ${Math.round(100*doneQ/totalQ)}٪ من الإجمالي</div>`;
+if(S.intro){const part2=k==='R'&&S.qi>=NACT;app.innerHTML=`<div class="quiz">${head}<div class="qcard intro"><span class="chip" style="align-self:center">${part2?'الجزء الثاني':k==='R'?'الجزء الأول':'تعليمات'}</span><h2>${part2?'المهن: أيها يجذبك؟':t.title+' — '+t.sub}</h2>
+<p>${part2?`ستظهر لك ${IT.J.length} مهنة. لا تفكر في قدرتك عليها أو في دخلها؛ فقط اسأل نفسك: هل تجذبني هذه المهنة وأحب أن أعرف عنها أو أعمل بها؟`:t.about+' '+(k==='R'?`ستقرأ ${NACT} نشاطاً وقدرة، أجب بـ«نعم» إن كنت تميل إليه أو تستطيعه، ثم تنتقل إلى قائمة المهن.`:k==='D'?'ستقرأ صفات مكتوبة بصيغة الغائب، اسأل نفسك: هل هذه الصفة تصفني في أغلب الأحوال؟':'ستقرأ عبارات عن نفسك، أجب بـ«نعم» إذا كانت العبارة تنطبق عليك في أغلب الأحوال.')}</p>
+<p class="note">استخدم لوحة المفاتيح: 1 = نعم، 2 = لا، Backspace = رجوع. تقدّمك يُحفظ تلقائياً.</p><div><button class="btn" data-act="begin">ابدأ</button></div></div></div>`;return}
+const it=t.items[S.qi];const a=S.ans[k][S.qi];const prompt=k==='R'?t.q[it[2]]:t.q;const shown=k==='R'?(it[2]?S.qi-NACT+1:S.qi+1):S.qi+1,of=k==='R'?(it[2]?IT.J.length:NACT):n;
+app.innerHTML=`<div class="quiz">${head}<div class="steps">${S.tests.map((x,i)=>`<span class="${i<=S.ti?'on':''}"></span>`).join('')}</div>
+<div class="qcard" key="${k}${S.qi}"><div class="qnum">${k==='R'?(it[2]?'المهن':'الأنشطة والقدرات')+' · ':''}العبارة ${shown} من ${of}</div><div class="qtext">${esc(it[1])}</div><div class="qprompt">${prompt}</div>
+<div class="ans"><button class="yes ${a===1?'sel':''}" data-a="1">نعم</button><button class="no ${a===0?'sel':''}" data-a="0">لا</button></div></div>
+<div class="qfoot"><button class="link" data-act="back" ${S.ti===0&&S.qi===0?'disabled':''}>→ السابق</button><span>${S.qi+1} / ${n}</span><button class="link" data-act="exit">حفظ والخروج</button></div></div>`}
+function answer(v){const k=S.tests[S.ti];S.ans[k][S.qi]=v;S.qi++;const n=TESTS[k].items.length;
+if(S.qi>=n){S.ti++;S.qi=0;if(S.ti>=S.tests.length){finish();return}S.intro=true}else if(k==='R'&&S.qi===NACT)S.intro=true;save();quiz()}
+function back(){if(S.intro&&!(S.tests[S.ti]==='R'&&S.qi===NACT)){if(S.ti===0)return;S.ti--;S.qi=TESTS[S.tests[S.ti]].items.length-1}else if(S.intro){S.qi--}else if(S.qi>0)S.qi--;else if(S.ti>0){S.ti--;S.qi=TESTS[S.tests[S.ti]].items.length-1}S.intro=false;save();quiz()}
+function finish(){const res={name:S.name,age:S.age,stage:S.stage,day:today(),ans:Object.fromEntries(S.tests.map(k=>[k,S.ans[k].map(v=>v?1:0)]))};res.code=encode(res);S.done=true;save();LS.del('bsl-progress-v1');S=null;LS.set('bsl-last',res);showResult(res,true)}
+function summaryLine(res){const A=analyze(res);const p=[];if(A.H)p.push('هيرمان: '+(whole(A.H)?'متوازن':hPair(A.H).n)+' ('+A.H.rank.slice(0,2).join('')+')');if(A.D)p.push('ديسك: '+discBlend(A.D).key);if(A.R)p.push('هولاند: '+A.R.rank.slice(0,3).join(''));return p.join(' | ')}
+function showResult(res,fresh){curRes=res;curCoach=false;window.scrollTo(0,0);app.innerHTML=report(res,false);const sb=$('#sendBox');const msg=`السلام عليكم${CONFIG.coachName?' '+CONFIG.coachName:''}، أنا ${res.name}. أنهيت مقاييس بوصلة.\n${summaryLine(res)}\nرمز النتيجة (يُلصق في لوحة المدرب):\n${res.code}`;
+const wa='https://wa.me/'+(CONFIG.coachWhatsApp||'').replace(/\D/g,'')+'?text='+encodeURIComponent(msg);
+sb.innerHTML=`<div class="send"><div><h3>${CONFIG.endpoint?'<span id="sendSt">جارٍ إرسال نتيجتك للمدرب…</span>':'الخطوة الأخيرة: أرسل نتيجتك لمدربك'}</h3><p class="meta" style="margin-top:8px">${CONFIG.endpoint?'يصل تقريرك الكامل للمدرب ليجهّز جلستك. يمكنك أيضاً إرساله عبر واتساب.':'اضغط «إرسال عبر واتساب» لتصل نتيجتك كاملة لمدربك، فيجهّز لك جلسة كوتشنج مبنية على تقريرك. إذا لم يعمل الزر فانسخ الرمز وأرسله له.'}</p>
+<div class="acts" style="margin-top:12px"><a class="btn wa" href="${wa}" target="_blank" rel="noopener">إرسال عبر واتساب</a><button class="btn ghost" data-copy="1">نسخ الرسالة</button>${isOwner&&db?'<button class="btn sea" data-act="savemine">حفظ في لوحة المتدربين</button>':''}</div></div><div><label>رمز نتيجتك</label><div class="code">${esc(res.code)}</div></div></div>`;
+sb.querySelector('[data-copy]').onclick=()=>copy(msg);const sm=sb.querySelector('[data-act=savemine]');if(sm)sm.onclick=()=>addTrainee(res.code).then(ok=>ok&&toast('حُفظ في لوحة المتدربين'));
+if(CONFIG.endpoint&&fresh){fetch(CONFIG.endpoint,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({name:res.name,age:res.age,stage:STAGES[res.stage]||'',summary:summaryLine(res),code:res.code})}).then(r=>r.json()).then(j=>{$('#sendSt')&&($('#sendSt').textContent=j.ok?'وصلت نتيجتك للمدرب ✓':'تعذّر الإرسال التلقائي، أرسلها عبر واتساب')}).catch(()=>{$('#sendSt')&&($('#sendSt').textContent='تعذّر الإرسال التلقائي، أرسلها عبر واتساب')})}}
+
+
+/* ===== تصدير PDF ===== */
+let curRes=null,curCoach=false,libP=null;
+function loadLibs(){return libP||(libP=Promise.all(['lib/html-to-image.js','lib/jspdf.umd.min.js'].map(src=>new Promise((ok,no)=>{const s=document.createElement('script');s.src=src;s.onload=ok;s.onerror=no;document.head.appendChild(s)}))).catch(e=>{libP=null;throw e}))}
+async function makePdf(btn){if(!curRes)return;const res=curRes,coach=curCoach;const label=btn.innerHTML;btn.disabled=true;btn.textContent='جارٍ تجهيز الملف…';let host;
+try{await loadLibs();await document.fonts.ready;host=document.createElement('div');host.className='pdfhost';host.innerHTML=report(res,coach,true);document.body.appendChild(host);
+const H=window.htmlToImage,{jsPDF}=window.jspdf;const fontCSS=await H.getFontEmbedCSS(host).catch(()=>'');const opt={pixelRatio:2,backgroundColor:'#f1eee8',fontEmbedCSS:fontCSS,cacheBust:false};
+const items=[];for(const top of host.children){if(top.classList.contains('rhead')){items.push({el:top.querySelector('.rcard'),gap:4});continue}const w=top.querySelector('.wrap');if(!w)continue;let first=true;for(const ch of w.children){items.push({el:ch,head:ch.matches('.kicker,h2,h3,p.meta,p.note:first-child,.sband')||(first&&ch.tagName==='H3'),gap:first?26:12});first=false}}
+for(let i=0;i<items.length;i++){btn.textContent=`جارٍ تجهيز الملف… ${Math.round(100*i/items.length)}٪`;items[i].c=await H.toCanvas(items[i].el,opt)}
+const pdf=new jsPDF({unit:'pt',format:'a4',compress:true});const PW=pdf.internal.pageSize.getWidth(),PH=pdf.internal.pageSize.getHeight(),M=30,BOT=PH-34;let y=M-8,page=1;
+const bg=()=>{pdf.setFillColor(241,238,232);pdf.rect(0,0,PW,PH,'F')};bg();
+const hOf=it=>{const w=it.full?PW:PW-2*M;return it.c.height*w/it.c.width};
+const newPage=()=>{pdf.addPage();page++;bg();y=M};
+items.forEach((it,i)=>{const w=it.full?PW:PW-2*M,x=it.full?0:M,h=hOf(it);if(it===items[0]&&it.full){pdf.addImage(it.c.toDataURL('image/jpeg',.92),'JPEG',0,0,w,h);y=h+8;return}
+y+=it.gap||0;let need=h;if(it.head){let j=i+1;while(j<items.length&&items[j].head){need+=hOf(items[j])+12;j++}if(j<items.length){const nh=hOf(items[j]);need+=nh<=BOT-M-need?nh:200}}
+if(y+Math.min(need,BOT-M)>BOT)newPage();
+if(h<=BOT-y){pdf.addImage(it.c.toDataURL('image/jpeg',.92),'JPEG',x,y,w,h);y+=h;return}
+let sy=0;const k=it.c.width/w;while(sy<it.c.height){if(BOT-y<60)newPage();const ph=Math.min(it.c.height-sy,Math.floor((BOT-y)*k));const s=document.createElement('canvas');s.width=it.c.width;s.height=ph;s.getContext('2d').drawImage(it.c,0,sy,it.c.width,ph,0,0,it.c.width,ph);pdf.addImage(s.toDataURL('image/jpeg',.92),'JPEG',x,y,w,ph/k);y+=ph/k;sy+=ph;if(sy<it.c.height)newPage()}});
+const n=pdf.getNumberOfPages();for(let p=1;p<=n;p++){pdf.setPage(p);pdf.setFont('helvetica','normal');pdf.setFontSize(9);pdf.setTextColor(120,130,128);pdf.text(`${p} / ${n}`,PW/2,PH-16,{align:'center'});pdf.text('Bawsala',PW-M,PH-16,{align:'right'})}
+const blob=pdf.output('blob');const fname=('بوصلة - '+res.name+(coach?' - تقرير المدرب':'')).replace(/[\\/:*?"<>|]/g,'')+'.pdf';
+let dl=null;try{dl=window.claude&&claude.use?await claude.use('downloads'):null}catch(e){}
+if(dl){try{await dl.save({filename:fname,data:blob});toast('تم حفظ الملف')}catch(e){toast(e&&e.code==='declined'?'تم إلغاء التحميل':e&&e.code==='host_unavailable'?'افتح الصفحة من المتصفح لتحميل الملف':'تعذّر تحميل الملف')}}
+else{const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=fname;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},4000)}
+}catch(e){console.error(e);toast('تعذّر إنشاء ملف PDF، حاول مرة أخرى')}finally{host&&host.remove();btn.disabled=false;btn.innerHTML=label}}
+
+/* ===== لوحة المدرب ===== */
+let T=[],tSub=null,sel=null,coachQ='',remote=null;const STL={new:'جديد',sched:'موعد محدد',done:'تمت الجلسة'};
+function addTrainee(code){const r=decode(code);if(!r){toast('الرمز غير صحيح أو ناقص');return Promise.resolve(false)}
+if(!db){toast('الحفظ متاح فقط من حساب المدرب');return Promise.resolve(false)}const id=hashId(r.code);if(T.some(x=>x.id===id)){toast('هذا المتدرب مضاف مسبقاً');sel=id;return Promise.resolve(true)}
+return db.collection('trainees').doc(id).set({code:r.code,name:r.name,addedAt:Date.now(),status:'new',notes:''}).then(()=>true).catch(e=>{toast(e&&e.code==='quota_exceeded'?'امتلأت مساحة التخزين':'تعذّر الحفظ');return false})}
+function subTrainees(){if(tSub||!db)return;let tm=setTimeout(()=>{if(route()==='coach'&&!T.length)toast('تعذّر الوصول للبيانات حالياً')},10000);
+tSub=db.collection('trainees').onSnapshot(s=>{clearTimeout(tm);T=s.docs.map(d=>({id:d.id,...d.data()})).sort((a,b)=>(b.addedAt||0)-(a.addedAt||0));if(route()==='coach')coachView(true)},e=>{clearTimeout(tm);toast('تعذّر تحميل المتدربين')})}
+async function loadRemote(pin){try{const r=await fetch(CONFIG.endpoint+'?pin='+encodeURIComponent(pin));const j=await r.json();if(!j.ok){toast('رمز الدخول غير صحيح');return}
+const loc=LS.get('bsl-coach-local')||{};remote=pin;T=j.rows.map(x=>{const id=hashId(x.code);return{id,code:x.code,name:x.name,addedAt:x.ts,status:(loc[id]||{}).status||'new',notes:(loc[id]||{}).notes||''}}).sort((a,b)=>b.addedAt-a.addedAt);coachView()}catch(e){toast('تعذّر الاتصال بالخادم')}}
+async function setField(id,f,v){const x=T.find(t=>t.id===id);if(!x||x[f]===v)return;x[f]=v;if(db&&isOwner){try{await db.collection('trainees').doc(id).update({[f]:v})}catch(e){toast('تعذّر الحفظ')}}else{const loc=LS.get('bsl-coach-local')||{};loc[id]={...(loc[id]||{}),[f]:v};LS.set('bsl-coach-local',loc)}}
+function coachView(fromSnap){const allowed=(isOwner&&db)||remote;
+if(!allowed){app.innerHTML=`<div class="wrap dash"><div class="card" style="max-width:560px;margin:0 auto;text-align:center"><h2>لوحة المدرب</h2>${CONFIG.endpoint?`<p class="meta">أدخل رمز الدخول الخاص بالمدرب.</p><form id="pf" class="acts" style="justify-content:center"><input class="in" id="pin" type="password" style="max-width:200px" placeholder="رمز الدخول"><button class="btn">دخول</button></form>`:`<p class="meta">هذه اللوحة خاصة بصاحب المنصة، وتفتح عند الدخول من حسابه. إذا كنت مدرباً فافتح الصفحة من حسابك.</p>`}<button class="btn ghost" data-act="home" style="margin-top:12px">العودة للمقاييس</button></div></div>`;const pf=$('#pf');if(pf)pf.onsubmit=e=>{e.preventDefault();loadRemote($('#pin').value)};return}
+if(sel){const x=T.find(t=>t.id===sel);const r=x&&decode(x.code);if(r){if(fromSnap&&document.activeElement&&document.activeElement.id==='notes')return;curRes=r;curCoach=true;window.scrollTo(0,0);
+app.innerHTML=`<div class="wrap" style="padding-top:20px"><div class="dhead"><button class="btn ghost" data-act="list">→ كل المتدربين</button><div class="acts"><select class="in" id="stsel" style="width:auto">${Object.entries(STL).map(([k,v])=>`<option value="${k}" ${x.status===k?'selected':''}>${v}</option>`).join('')}</select><button class="btn ghost" data-act="copycode">نسخ الرمز</button>${db&&isOwner?'<button class="btn ghost" data-act="del">حذف</button>':''}</div></div>
+<div class="card" style="margin-top:16px"><label for="notes">ملاحظات الجلسة (تُحفظ تلقائياً)</label><textarea class="in" id="notes" placeholder="ما الذي اتفقتما عليه؟ موعد المتابعة؟">${esc(x.notes||'')}</textarea></div></div>${report(r,true)}`;
+$('#stsel').onchange=e=>setField(x.id,'status',e.target.value);const nt=$('#notes');let h;nt.oninput=()=>{clearTimeout(h);h=setTimeout(()=>setField(x.id,'notes',nt.value),900)};nt.onblur=()=>{clearTimeout(h);setField(x.id,'notes',nt.value)};return}sel=null}
+const wk=Date.now()-7*864e5;const fl=T.filter(x=>!coachQ||x.name.includes(coachQ));
+app.innerHTML=`<div class="wrap dash"><div class="dhead"><div><h1 style="font-size:clamp(28px,4vw,40px)">لوحة المدرب</h1><p class="meta">نتائج المتدربين وتقارير الكوتشنج</p></div></div>
+<div class="stats"><div><b>${T.length}</b><span>متدرب</span></div><div><b>${T.filter(x=>x.addedAt>wk).length}</b><span>هذا الأسبوع</span></div><div><b>${T.filter(x=>x.status==='done').length}</b><span>جلسات منجزة</span></div></div>
+<div class="dgrid">${db&&isOwner?`<div class="card"><h3>إضافة نتيجة متدرب</h3><p class="meta" style="margin:6px 0 12px">الصق رسالة الواتساب كاملة أو الرمز الذي يبدأ بـ BSL1.</p><textarea class="in" id="imp" placeholder="الصق الرسالة هنا"></textarea><button class="btn" data-act="import" style="margin-top:10px;width:100%">إضافة وعرض التقرير</button><p class="note" style="margin-top:12px">رابط المنصة الذي ترسله للشباب هو رابط هذه الصفحة نفسها بعد مشاركتها من زر Share.</p></div>`:'<div></div>'}
+<div><input class="in" id="q" placeholder="ابحث بالاسم" value="${esc(coachQ)}" style="margin-bottom:12px"><div class="list">${fl.length?fl.map(x=>{const r=decode(x.code);const s=r?summaryLine(r):'';return`<button class="trow" data-open="${esc(x.id)}"><span class="av">${esc((x.name||'؟').trim()[0])}</span><span><span class="nm">${esc(x.name)}</span><span class="sub" style="display:block">${r?dayStr(r.day)+(r.age?' · '+r.age+' سنة':''):''}</span><span class="sub" style="display:block">${esc(s)}</span></span><span class="st ${esc(x.status)}">${STL[x.status]||''}</span></button>`}).join(''):`<div class="empty">${T.length?'لا نتائج مطابقة':'لا يوجد متدربون بعد. عندما يرسل لك شاب نتيجته الصقها في خانة الإضافة.'}</div>`}</div></div></div></div>`;
+const q=$('#q');q.oninput=()=>{coachQ=q.value.trim();const p=q.selectionStart;coachView();const q2=$('#q');q2.focus();q2.setSelectionRange(p,p)}}
+
+/* ===== التوجيه والأحداث ===== */
+const route=()=>location.hash==='#coach'?'coach':'main';
+function render(){renderNav();if(route()==='coach'){subTrainees();coachView();return}if(S&&!S.done&&S._go){quiz();return}home()}
+window.addEventListener('hashchange',()=>{sel=null;render()});
+document.addEventListener('click',e=>{const b=e.target.closest('[data-pick],[data-act],[data-a],[data-go],[data-open]');if(!b)return;
+if(b.dataset.pick){const k=b.dataset.pick;pick.has(k)?pick.delete(k):pick.add(k);b.setAttribute('aria-pressed',pick.has(k));return}
+if(b.dataset.a){answer(+b.dataset.a);return}
+if(b.dataset.go){document.getElementById(b.dataset.go)?.scrollIntoView({behavior:'smooth'});return}
+if(b.dataset.open){sel=b.dataset.open;coachView();return}
+const a=b.dataset.act;
+if(a==='tostart'){$('#f').scrollIntoView({behavior:'smooth',block:'center'});setTimeout(()=>$('#nm').focus({preventScroll:true}),500)}else if(a==='tohow'){$('#how').scrollIntoView({behavior:'smooth'})}else if(a==='begin'){S.intro=false;save();quiz()}else if(a==='back')back();else if(a==='exit'){S._go=false;save();home()}
+else if(a==='resume'){S._go=true;quiz()}else if(a==='discard'){LS.del('bsl-progress-v1');S=null;home()}
+else if(a==='last'){showResult(LS.get('bsl-last'),false)}else if(a==='coach'){location.hash='coach';if(route()==='coach')render()}
+else if(a==='home'){history.replaceState(null,'',location.pathname+location.search);sel=null;render()}
+else if(a==='list'){sel=null;coachView()}else if(a==='import'){const v=$('#imp').value;addTrainee(v).then(ok=>{if(ok){const r=decode(v);sel=hashId(r.code);coachView()}})}
+else if(a==='pdf'){makePdf(b)}else if(a==='copycode'){const x=T.find(t=>t.id===sel);x&&copy(x.code)}
+else if(a==='del'){if(b.dataset.sure){db.collection('trainees').doc(sel).delete().then(()=>{sel=null;toast('تم الحذف');coachView()}).catch(()=>toast('تعذّر الحذف'))}else{b.dataset.sure=1;b.textContent='تأكيد الحذف؟';b.style.color='var(--accink)'}}});
+document.addEventListener('submit',e=>{if(e.target.id==='f'){e.preventDefault();startNew();if(S)S._go=true}});
+document.addEventListener('keydown',e=>{if(route()!=='main'||!S||!S._go||e.target.matches('input,textarea,select'))return;if(S.intro&&e.key==='Enter'){S.intro=false;save();quiz();return}if(S.intro)return;
+if(e.key==='1'||e.key==='١')answer(1);else if(e.key==='2'||e.key==='٢')answer(0);else if(e.key==='Backspace'){e.preventDefault();back()}});
+$('#home').onclick=()=>{if(location.hash)history.replaceState(null,'',location.pathname+location.search);sel=null;if(S)S._go=false;render()};
+$('#coachLink').onclick=()=>{location.hash='coach';if(route()==='coach')render()};
+if(S&&S.done){LS.del('bsl-progress-v1');S=null}
+render();
+(async()=>{try{if(!window.claude||!claude.use)return;user=await claude.use('user');isOwner=(await user?.isOwner())??false;if(isOwner)db=await claude.use('db');renderNav();if(route()==='coach'){subTrainees();if(!sel)coachView()}}catch(e){}})();
+}
+</script>
+</body>
+</html>
